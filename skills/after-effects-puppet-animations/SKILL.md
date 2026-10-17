@@ -21,6 +21,16 @@ Use the user's requested duration (default 10 seconds), actual Illustrator artbo
 - Resolve missing links/fonts before delivering a supposedly complete animation. Do not silently ignore a missing image. Never recreate or replace a logo without authorization.
 - Preserve source color management and AE project depth. Forcing 8 bpc does not guarantee accurate color.
 
+## Illustrator workspace: one working document
+
+- Keep at most **one workflow-owned Illustrator document/tab open at a time**. Reuse the supplied file's existing document session or one working copy; do not open both alongside multiple review copies. Preserve all existing user-owned documents without closing, saving or rearranging them.
+- Work inside the supplied file and its actual artboards. Do not create extra artboards, documents or tabs for inspection, tests, individual objects, SVG reviews, previews or intermediate saves.
+- Handle filesystem copies, manifests, SVG parsing, comparison renders and other diagnostics in the background/cache. A temporary file on disk is not a reason to open it in Illustrator. Prefer filesystem inspection and exports from the existing document session.
+- Some exports can change Illustrator's document identity. Track and restore that same session rather than reopening the original or exported file and leaving an additional tab behind. Before using the runner, ensure its preparation/export path follows this rule; instructions alone do not change the helper's behavior.
+- Open an additional Illustrator document only when a required host operation genuinely cannot use the current session. Explain the specific need, keep that exception temporary, and close only that workflow-owned document as soon as the operation finishes. Never accumulate four or five working tabs.
+- Process multiple supplied files sequentially. Finish and release the previous workflow-owned working document before opening the next; do not open a batch simultaneously. Retain only the requested current/final document for the user.
+- When the user requests a skill-only edit, change the skill instructions only. Do not launch Adobe apps, run the animation, open documents or clean up the current workspace unless separately requested.
+
 ## Inspect, plan, animate, verify
 
 1. Inspect the file and its appearance, groups, opacity and visible geometry. Identify independent animation units and record a coverage manifest: every visible leaf belongs to exactly one unit, directly or through a protected ancestor. Reuse the open document; don't repeatedly close/reopen it.
@@ -38,7 +48,7 @@ Use the user's requested duration (default 10 seconds), actual Illustrator artbo
 - Only remove workflow-created extras after identifying ownership. Use recoverable cleanup; never delete unrelated downloads or other design work. Don't report cleanup if none was necessary.
 - Never edit/save/discard an unrelated AE project. Start in an empty project. Between batch inputs, close only the saved project owned by that invocation, and refuse if the user changed it.
 - The final AE Project panel should contain the target composition and its Illustrator footage folder; no helper compositions, solids or unused imports. Keep the linked AI permanently.
-- Close the prepared Illustrator document after successful AE completion only if no other documents are open, using `cleanup_illustrator.jsx`.
+- Release workflow-owned temporary/review documents immediately after use, even when unrelated user documents are open; never close the unrelated documents. Keep the requested current/final artwork available. `cleanup_illustrator.jsx` currently closes the final prepared document only when no other documents are open; it is not sufficient to enforce temporary-tab cleanup by itself.
 - Existing final pairs must be reviewed/archived before replacement, never blindly deleted.
 
 ## Runtime
