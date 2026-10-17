@@ -1,0 +1,12 @@
+{
+  "name": "gdrive",
+  "displayName": "Google Drive",
+  "version": "0.0.5",
+  "description": "Search, upload, download, and share files.",
+  "logo": "https://www.gstatic.com/images/branding/productlogos/drive_2026/v2/web/192px.svg",
+  "suggestedPrompts": [
+    "Find last quarter's budget and share it with Alex",
+    "Move this week's design exports into the Launch folder",
+    "Download the Q3 report as a PDF"
+  ]
+}

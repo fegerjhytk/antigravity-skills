@@ -1,0 +1,12 @@
+{
+  "name": "roo-code",
+  "displayName": "Roo Code",
+  "version": "3.54.0",
+  "description": "Multi-model role-based AI coding modes (Architect, Code, Debug, Ask, Orchestrator) and .roo/mcp.json project tool integration for Antigravity.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Switch to Roo Architect mode and design the system architecture",
+    "Use Roo Orchestrator mode to break this feature into subtask waves",
+    "Sync project .roo/mcp.json and .roorules into Antigravity"
+  ]
+}

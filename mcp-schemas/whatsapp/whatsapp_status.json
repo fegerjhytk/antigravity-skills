@@ -1,0 +1,1 @@
+{"name":"whatsapp_status","description":"Check whether WhatsApp is currently connected and authenticated.","parameters":{"properties":{},"required":[],"type":"object"}}

@@ -1,0 +1,235 @@
+{
+  "activeProduct": "illustrator-export-whatsapp",
+  "products": {
+    "illustrator-export-whatsapp": {
+      "product": "illustrator-export-whatsapp",
+      "sessionId": "01a14648-e51e-7e10-ba9b-1531eff09984",
+      "chatTitle": "Improve Illustrator export app",
+      "summary": "Native macOS Menu Bar app (Swift) for Adobe Illustrator exporting 300 PPI artboards to WhatsApp coordinators (Design Drop)",
+      "keywords": [
+        "illustrator",
+        "whatsapp",
+        "export",
+        "artboard",
+        "menubar",
+        "menu bar",
+        "dispatch",
+        "300 ppi",
+        "swift",
+        "daemon"
+      ],
+      "firstAsked": "2026-10-17T01:25:19.558Z",
+      "lastAsked": "2026-10-17T01:25:48.832Z",
+      "turnCount": 2,
+      "historyFiles": [
+        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-16T19-55-19-558Z.md",
+        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-16T19-55-48-832Z.md"
+      ],
+      "associatedFiles": [
+        "/Users/deep/.gemini/config/skills/illustrator-export-whatsapp/bin/IllustratorMenuBar.swift",
+        "/Users/deep/.gemini/config/skills/illustrator-export-whatsapp/bin/dispatch.sh",
+        "/Users/deep/.gemini/config/skills/illustrator-export-whatsapp/SKILL.md"
+      ]
+    },
+    "after-effects-puppet-animations": {
+      "product": "after-effects-puppet-animations",
+      "sessionId": "01a1463a-4647-7632-a9dd-7c8fb211f032",
+      "chatTitle": "Optimize Illustrator animation",
+      "relatedSessionIds": [
+        "01a1463a-4647-7632-a9dd-7c8fb211f032",
+        "01a14610-13e7-7c42-89ec-7b18f03f0272",
+        "01a145f3-a191-75e0-835d-98ed2fee8d92",
+        "01a145f3-149f-70e2-9e3d-b2a80f61d0bd"
+      ],
+      "summary": "ExtendScript animation engine for Adobe After Effects from Illustrator files with recipe replication, kinetic easing, and keeping AI files open",
+      "keywords": [
+        "puppet",
+        "animation",
+        "after effects",
+        "after-effects",
+        "kinetic",
+        "extendscript",
+        "recipe",
+        "aep",
+        "comp",
+        "anchor point",
+        "motion"
+      ],
+      "firstAsked": "2026-10-16T18:22:04.442Z",
+      "lastAsked": "2026-10-16T19:39:53.178Z",
+      "turnCount": 4,
+      "historyFiles": [
+        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-16T18-22-04-442Z.md"
+      ],
+      "associatedFiles": [
+        "/Users/deep/.gemini/config/skills/after-effects-puppet-animations/scripts/apply_puppet_animation.jsx",
+        "/Users/deep/.gemini/config/skills/pub-perk-animation/SKILL.md"
+      ]
+    },
+    "canva-illustrator-uploader": {
+      "product": "canva-illustrator-uploader",
+      "sessionId": "01a13676-7e50-7690-bd09-9940a926b2e6",
+      "chatTitle": "Find Canva upload-to-design workflow",
+      "summary": "Canva Connect REST API v1 & Canva MCP integration for uploading native Adobe Illustrator (.ai) and PDF files into editable Canva designs",
+      "keywords": [
+        "canva",
+        "canva api",
+        "upload",
+        "create-upload-url",
+        "imports",
+        "fileid",
+        "design id",
+        "connect api",
+        "mcp"
+      ],
+      "firstAsked": "2026-10-13T18:11:48.659Z",
+      "lastAsked": "2026-10-13T18:11:48.659Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": [
+        "/Users/deep/.gemini/config/skills/canva-illustrator-uploader/SKILL.md",
+        "/Users/deep/Documents/ChatGPT/Deep/output/canva-import.mjs"
+      ]
+    },
+    "illustrator-artboard-improver": {
+      "product": "illustrator-artboard-improver",
+      "sessionId": "01a138fa-3099-7c71-b351-b97f49ed0939",
+      "chatTitle": "Improve artboard 2",
+      "relatedSessionIds": [
+        "01a138fa-3099-7c71-b351-b97f49ed0939",
+        "01a134ff-2ae9-70d2-8ecf-641917c104be",
+        "01a12fe9-deb9-7d33-990b-c164d8de1f0a"
+      ],
+      "summary": "Illustrator artboard design inspection, hierarchy improvements, reference layout matching, and typography refinements via improver skill",
+      "keywords": [
+        "improver",
+        "artboard",
+        "layout",
+        "typography",
+        "font",
+        "pasteboard",
+        "illustrator design",
+        "design refinement"
+      ],
+      "firstAsked": "2026-10-13T11:22:36.808Z",
+      "lastAsked": "2026-10-14T05:54:57.051Z",
+      "turnCount": 3,
+      "historyFiles": [],
+      "associatedFiles": [
+        "/Users/deep/.gemini/config/skills/improver/SKILL.md"
+      ]
+    },
+    "silver-okh-brand-design": {
+      "product": "silver-okh-brand-design",
+      "sessionId": "01a13e04-c4cb-7e61-a65b-2908c7aeb250",
+      "chatTitle": "Identify Silver OKH brand reference",
+      "relatedSessionIds": [
+        "01a13e04-c4cb-7e61-a65b-2908c7aeb250",
+        "01a13e0d-6691-7b72-9e7d-7ec670598268"
+      ],
+      "summary": "Silver OKH brand identity, Diwali Property Fest at Holiday Inn Business Bay, luxury real estate banner design & visual references",
+      "keywords": [
+        "silver okh",
+        "property fest",
+        "diwali property fest",
+        "business bay",
+        "okh",
+        "real estate",
+        "holiday inn"
+      ],
+      "firstAsked": "2026-10-15T05:25:17.860Z",
+      "lastAsked": "2026-10-15T05:33:48.608Z",
+      "turnCount": 2,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "dubai-creative-visuals": {
+      "product": "dubai-creative-visuals",
+      "sessionId": "01a1439b-797c-75b1-a90d-292b4c93a5d9",
+      "chatTitle": "Create Dubai newspaper portrait",
+      "relatedSessionIds": [
+        "01a1439b-797c-75b1-a90d-292b4c93a5d9",
+        "01a14423-0e2e-7272-af42-0a7c20975333",
+        "01a13e8b-2ed8-71e1-ace7-46885f585300",
+        "01a138d9-4a59-7b02-a4fb-6fac4ca328df"
+      ],
+      "summary": "Dubai high-rise creative assets, 9:16 vertical newspaper portrait, 4K upscale, skyline visuals, Dubai flag graphics, and text/logo cleaning",
+      "keywords": [
+        "dubai",
+        "newspaper",
+        "balcony",
+        "skyline",
+        "dubai flag",
+        "4k",
+        "portrait",
+        "high-rise",
+        "remove logo"
+      ],
+      "firstAsked": "2026-10-14T05:20:42.926Z",
+      "lastAsked": "2026-10-16T09:56:28.688Z",
+      "turnCount": 4,
+      "historyFiles": [],
+      "associatedFiles": [
+        "/Users/deep/Documents/ChatGPT/Deep/dubai-photo-blue-gold-4k.png",
+        "/Users/deep/Documents/ChatGPT/Deep/dubai-realistic-blue-gold-4k.png"
+      ]
+    },
+    "translation-thankyou-slides": {
+      "product": "translation-thankyou-slides",
+      "sessionId": "01a13f18-5950-7bb0-9a3c-bb71ea2fc871",
+      "chatTitle": "Create translation thank-you slide",
+      "relatedSessionIds": [
+        "01a13f18-5950-7bb0-9a3c-bb71ea2fc871",
+        "01a14322-fd5a-7aa2-83cf-2db3720cfb1c"
+      ],
+      "summary": "Multi-language presentation slide deck thanking translation sitemanagers (Chinese, Japanese, Korean, Spanish, Portuguese, English) for Design Drop / KLM",
+      "keywords": [
+        "translation",
+        "thank you slide",
+        "sitemanager",
+        "slide",
+        "presentation",
+        "klm",
+        "multilingual",
+        "thank-you phrases"
+      ],
+      "firstAsked": "2026-10-15T10:25:35.205Z",
+      "lastAsked": "2026-10-16T05:15:38.933Z",
+      "turnCount": 2,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "clarify-request": {
+      "product": "clarify-request",
+      "sessionId": "01a14648-24cf-7031-9a19-a451ca371676",
+      "chatTitle": "Clarify request",
+      "summary": "Discovered Codex session: \"Clarify request\"",
+      "keywords": [
+        "clarify",
+        "request"
+      ],
+      "firstAsked": "2026-10-16T19:55:00.596743Z",
+      "lastAsked": "2026-10-16T19:55:00.596743Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "create-illustrator-design-skill": {
+      "product": "create-illustrator-design-skill",
+      "sessionId": "01a1467c-b817-7093-a2d2-3da53a9f242f",
+      "chatTitle": "Create Illustrator design skill",
+      "summary": "Discovered Codex session: \"Create Illustrator design skill\"",
+      "keywords": [
+        "create",
+        "illustrator",
+        "design",
+        "skill"
+      ],
+      "firstAsked": "2026-10-16T20:53:00.995029Z",
+      "lastAsked": "2026-10-16T20:53:00.995029Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    }
+  }
+}

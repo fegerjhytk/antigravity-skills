@@ -1,0 +1,1 @@
+{"name":"blender_status","description":"Check whether the live Blender MCP TCP server (127.0.0.1:9876) is reachable and whether /Applications/Blender.app is installed for headless execution.","parameters":{"properties":{"port":{"default":9876,"description":"Optional TCP port (defaults to 9876).","type":"integer"}},"type":"object"}}

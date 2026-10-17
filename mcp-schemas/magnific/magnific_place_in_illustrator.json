@@ -1,0 +1,24 @@
+{
+  "name": "magnific_place_in_illustrator",
+  "description": "Context-aware smart asset placement directly into the active Adobe Illustrator document artboard or selection using pure headless vectors/renders.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "request": {
+        "type": "string",
+        "description": "What to place (e.g. 'phone icon', 'dubai background', 'instagram logo', 'luxury tower')."
+      },
+      "mode": {
+        "type": "string",
+        "description": "Placement mode: 'icon' (flat 2D vector path matching artboard swatch), 'photo' (artboard-sized photo), or 'cutout' (transparent object).",
+        "enum": ["icon", "photo", "cutout"]
+      },
+      "swap": {
+        "type": "boolean",
+        "description": "Set to true to cycle/replace currently selected object in-place ('try another').",
+        "default": false
+      }
+    },
+    "required": ["request"]
+  }
+}

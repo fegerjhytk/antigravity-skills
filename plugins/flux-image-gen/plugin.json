@@ -1,0 +1,11 @@
+{
+  "name": "flux-image-gen",
+  "displayName": "FLUX Image Generator (Pollinations)",
+  "version": "1.0.0",
+  "description": "Free, browserless, zero-auth image generation powered by FLUX.1 via Pollinations.ai. Saves high-resolution images directly to Downloads.",
+  "suggestedPrompts": [
+    "Generate a photorealistic portrait of an astronaut on Mars",
+    "Create a cyberpunk city skyline at night with FLUX",
+    "Generate a fantasy landscape with floating islands"
+  ]
+}

@@ -1,0 +1,1 @@
+{"name":"blender_delete_object","description":"Delete a named object from the open Blender scene.","parameters":{"properties":{"name":{"description":"Name of the object to delete.","type":"string"}},"required":["name"],"type":"object"}}

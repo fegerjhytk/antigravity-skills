@@ -1,0 +1,12 @@
+{
+  "name": "coderabbit",
+  "displayName": "CodeRabbit",
+  "version": "0.23.0",
+  "description": "AI-powered local code review for uncommitted changes, branches, and commits in Antigravity via the official CodeRabbit CLI.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Run a CodeRabbit review on my local git changes",
+    "Authenticate CodeRabbit CLI with coderabbit auth login",
+    "Review the current branch and fix all CodeRabbit findings"
+  ]
+}

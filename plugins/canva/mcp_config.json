@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "canva": {
+      "command": "node",
+      "args": [
+        "/Users/deep/.gemini/config/plugins/canva/server.js"
+      ]
+    }
+  }
+}

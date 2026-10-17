@@ -1,0 +1,18 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Kolkata 0 9 * * *",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "Generate a curated daily AI creative digest with 3-5 distinct concept themes, production-ready prompts optimized for FLUX and Canva, 3D styling suggestions, and color swatches. Save the daily briefing to /Users/deep/Downloads/daily-creative-inspiration.md."
+  ],
+  "restart_policy": "always",
+  "display_name": "Daily AI Creative Inspiration & Prompt Digest",
+  "description": "Every day at 9:00 AM (Asia/Kolkata), generates fresh AI art prompts, design themes, 3D suggestions, and color palettes.",
+  "agent_permissions": {
+    "access_grants": [
+      "write_file(/Users/deep/Downloads/daily-creative-inspiration.md)"
+    ]
+  }
+}

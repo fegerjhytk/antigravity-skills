@@ -1,0 +1,1 @@
+{"name":"instagram_status","description":"Check Instagram authentication status, active user profile details, and all saved accounts.","parameters":{"properties":{"account":{"description":"Optional specific account username to check","type":"string"},"username":{"description":"Optional specific account username to check (alias for account)","type":"string"}},"type":"object"}}

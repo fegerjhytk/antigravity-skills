@@ -1,0 +1,41 @@
+{
+  "accounts": {
+    "deepanshu": {
+      "username": "deepans.designstudio",
+      "displayName": "Deepanshu Design Studio",
+      "aliases": ["deepanshu", "deepans", "studio", "deepans.designstudio"],
+      "accountType": "Creator / Professional",
+      "supportsWebScheduling": true,
+      "scheduledContentUrl": "https://www.instagram.com/scheduled_content/",
+      "profileUrl": "https://www.instagram.com/deepans.designstudio/",
+      "defaultTheme": "AI Commercials & Generative Motion Design"
+    },
+    "vandana": {
+      "username": "vandanacreation09",
+      "displayName": "Vandana Creation",
+      "aliases": ["vandana", "vandanacreation", "vandanacreation09", "vandana creation"],
+      "accountType": "Business",
+      "supportsWebScheduling": false,
+      "scheduledContentUrl": null,
+      "webSchedulingLimitation": "Web desktop interface returns 404 for /scheduled_content/. Native scheduling requires Instagram Mobile App. Immediate publishing is 100% supported via Web.",
+      "profileUrl": "https://www.instagram.com/vandanacreation09/",
+      "defaultTheme": "Commercial Products & Generative AI Video Showcase"
+    }
+  },
+  "aspectRatios": {
+    "portrait": {
+      "label": "Original 9:16 Portrait (Vertical Reel)",
+      "cropOption": "Original",
+      "nominalRatio": 0.5625,
+      "minRatio": 0.50,
+      "maxRatio": 0.65
+    },
+    "widescreen": {
+      "label": "Original 16:9 Widescreen (Horizontal Cinematic)",
+      "cropOption": "Original",
+      "nominalRatio": 1.777,
+      "minRatio": 1.40,
+      "maxRatio": 1.95
+    }
+  }
+}

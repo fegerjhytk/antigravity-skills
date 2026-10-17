@@ -1,0 +1,14 @@
+{
+  "name": "flux-image-gen-mcp",
+  "version": "1.0.0",
+  "description": "FLUX Image Generator MCP Server via Pollinations.ai",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test-gen": "node generate.js"
+  },
+  "keywords": ["mcp", "flux", "pollinations", "image-generation", "ai"],
+  "author": "",
+  "license": "MIT"
+}

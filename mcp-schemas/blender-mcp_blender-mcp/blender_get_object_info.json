@@ -1,0 +1,1 @@
+{"name":"blender_get_object_info","description":"Get detailed transform, mesh (vertices/edges/polygons), material, and modifier info for a specific object in the open Blender scene.","parameters":{"properties":{"name":{"description":"Exact name of the Blender object (e.g. 'Cube', 'Camera').","type":"string"}},"required":["name"],"type":"object"}}

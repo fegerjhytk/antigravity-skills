@@ -1,0 +1,12 @@
+{
+  "name": "ralph-loop",
+  "displayName": "Ralph Loop for Antigravity",
+  "version": "0.6.4",
+  "description": "Autonomous iterative AI coding loop for Antigravity using externalized file memory (PRD.md and progress.txt) with fresh agent context per iteration.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a PRD.md with discrete tasks for Ralph Loop",
+    "Start the Ralph Loop on PRD.md with max 10 iterations",
+    "Check Ralph Loop progress in progress.txt"
+  ]
+}

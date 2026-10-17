@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "magnific": {
+      "command": "node",
+      "args": [
+        "/Users/deep/.gemini/config/plugins/magnific/server.js"
+      ],
+      "env": {
+        "MAGNIFIC_API_KEY": "MSe71acb729bb54998838a1132965a23d2",
+        "MAGNIFIC_DOWNLOAD_DIR": "/Users/deep/Downloads"
+      }
+    }
+  }
+}

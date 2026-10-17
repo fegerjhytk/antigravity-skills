@@ -1,0 +1,1 @@
+{"name":"whatsapp_list_recent_chats","description":"List recent WhatsApp chats with last message previews and timestamps.","parameters":{"properties":{"limit":{"default":20,"description":"Maximum number of chats to return (default: 20).","type":"integer"}},"required":[],"type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"blender_get_scene_info","description":"Get detailed information about the active scene in the open Blender session (objects, materials count, render engine, resolution, camera, world).","parameters":{"properties":{},"type":"object"}}

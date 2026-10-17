@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "blender-mcp": {
+      "command": "/Users/deep/.gemini/antigravity/bin/node",
+      "args": [
+        "/Users/deep/.gemini/config/plugins/blender-mcp/server.js"
+      ]
+    }
+  }
+}

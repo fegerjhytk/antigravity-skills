@@ -1,0 +1,27 @@
+# Dependencies & build output
+**/node_modules/
+**/dist/
+**/build/
+**/.next/
+**/.nuxt/
+**/.turbo/
+
+# Sensitive authentication & sessions
+**/auth_info*/
+**/sessions/
+**/session-*
+**/.mcp-auth/
+*.pem
+*.key
+*.cert
+
+# Antigravity project workspaces
+projects/
+
+# OS and temporary files
+.DS_Store
+**/.DS_Store
+*.tmp
+*.log
+*.swp
+Thumbs.db

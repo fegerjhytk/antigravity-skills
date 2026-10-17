@@ -1,0 +1,1 @@
+{"name":"flow_get_job_status","description":"Check generation progress percentage and completion status in Google Flow","parameters":{"$schema":"http://json-schema.org/draft-07/schema#","properties":{},"type":"object"}}

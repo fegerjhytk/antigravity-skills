@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "flux-image-gen": {
+      "command": "node",
+      "args": [
+        "/Users/deep/.gemini/config/plugins/flux-image-gen/server.js"
+      ]
+    }
+  }
+}
