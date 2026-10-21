@@ -131,26 +131,34 @@ function parseBrief(rawText) {
     const lines = rawText.split('\n').map(l => l.trim()).filter(l => l.length > 0);
     if (lines.length === 0) throw new Error("Empty brief provided");
 
-    // Line 1 is the Title / File Name
-    let titleLine = lines[0];
-    titleLine = titleLine.replace(/^[0-9]+[\.\)]\s*/, '').trim();
+    // Check if line 0 starts directly with a slide header
+    const slideMatchLine0 = lines[0].match(/^(?:SLIDE\s*(\d+)|(\d+)\.)/i);
+    let titleLine = "";
+    let startIndex = 0;
+
+    if (!slideMatchLine0) {
+        // Line 0 is an explicit Title / File Name
+        titleLine = lines[0].replace(/^[0-9]+[\.\)]\s*/, '').trim();
+        startIndex = 1;
+    }
 
     const slides = [];
     let currentSlide = null;
 
-    // Matches "SLIDE 1 (HOOK): ...", "SLIDE 1:", "SLIDE 1 (HOOK)", or "SLIDE 2"
-    const slideRegex = /^(?:SLIDE\s*(\d+)(?:\s*\((.*?)\))?|(\d+)\.)(?:\s*:\s*(.*))?$/i;
+    // Matches "SLIDE 1 HEADLINE: ...", "SLIDE 1 HEADLINE ...", "SLIDE 1 (HOOK): ...", "SLIDE 1:", "SLIDE 1"
+    const slideRegex = /^(?:SLIDE\s*(\d+)(?:\s*\((.*?)\))?|(\d+)\.)(?:\s*[:\-]\s*|\s+HEADLINE\s*[:\-]?\s*|\s+)?(.*)$/i;
 
-    for (let i = 1; i < lines.length; i++) {
-        const line = lines[i];
+    for (let i = startIndex; i < lines.length; i++) {
+        let line = lines[i];
         if (line.match(/^Reference:\s*/i) && slides.length === 0) continue;
 
         const match = line.match(slideRegex);
 
-        if (match) {
+        if (match && (match[1] || match[3])) {
             const slideNum = match[1] || match[3] || (slides.length + 1);
-            const tag = match[2] || '';
-            const rest = match[4] || '';
+            const tag = match[2] || (slideNum == 1 ? 'HOOK' : '');
+            let rest = (match[4] || '').trim();
+            rest = rest.replace(/^HEADLINE\s*[:\-]?\s*/i, '').trim();
 
             currentSlide = {
                 num: parseInt(slideNum, 10),
@@ -165,8 +173,15 @@ function parseBrief(rawText) {
             };
             slides.push(currentSlide);
         } else if (currentSlide) {
-            currentSlide.rawLines.push(line);
+            line = line.replace(/^BODY(?:\s+COPY)?\s*[:\-]?\s*/i, '').trim();
+            if (line.length > 0) {
+                currentSlide.rawLines.push(line);
+            }
         }
+    }
+
+    if (!titleLine && slides.length > 0 && slides[0].rawLines.length > 0) {
+        titleLine = slides[0].rawLines[0].trim();
     }
 
     // Process each slide for image links and non-repeating 2-part sentence division
@@ -585,36 +600,6 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
             if (color) ca.fillColor = color;
             if (align) tf.textRange.paragraphAttributes.justification = align;
 
-            // Auto-size calculation: measure rendered lines and apply snug height
-            var lineCount = Math.max(1, tf.lines.length);
-            var snugHeight = Math.ceil((lineCount * leading) + (fontSize * 0.5));
-
-            // Recreate frame to exact snug height so zero overset and zero empty space
-            if (Math.abs(snugHeight - defaultHeight) > 10 || snugHeight > defaultHeight) {
-                tf.remove();
-                var snugPath = container.pathItems.rectangle(top, left, width, snugHeight);
-                tf = container.textFrames.areaText(snugPath);
-                tf.name = name;
-                tf.contents = text;
-                
-                var caNew = tf.textRange.characterAttributes;
-                if (font) caNew.textFont = font;
-                caNew.size = fontSize;
-                caNew.autoLeading = false;
-                caNew.leading = leading;
-                if (color) caNew.fillColor = color;
-                if (align) tf.textRange.paragraphAttributes.justification = align;
-            }
-
-            // Apply native Illustrator Area Type Auto-Size
-            if (actionLoaded) {
-                try {
-                    doc.selection = null;
-                    tf.selected = true;
-                    app.doScript("SetAreaTypeOptions", "JournalAutoSize");
-                } catch(eAction) {}
-            }
-
             return { tf: tf, height: tf.height };
         }
 
@@ -628,6 +613,22 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
         var part2DefH = Math.round(H * 0.28);
         var part2Top  = part1Top - (part1ActualH > 0 ? part1ActualH + 20 : 0);
         var res2 = createOrUpdateAutoSizedParagraph(layerText, targetPrefix + "_MainHighlight", abLeft + 80, part2Top, W - 160, part2DefH, s.part2, fontMain, MAIN_FONT_SIZE, MAIN_LEADING, textColor, Justification.LEFT);
+    }
+
+    app.redraw();
+
+    // Two-pass native Auto-Size application on all text frames
+    if (actionLoaded) {
+        for (var f = 0; f < layerText.textFrames.length; f++) {
+            var aTf = layerText.textFrames[f];
+            if (aTf.kind === TextType.AREATEXT) {
+                try {
+                    doc.selection = null;
+                    aTf.selected = true;
+                    app.doScript("SetAreaTypeOptions", "JournalAutoSize");
+                } catch(eAction) {}
+            }
+        }
     }
 
     // Clear selection so nothing remains highlighted
@@ -645,7 +646,11 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
     var saveOpts = new IllustratorSaveOptions();
     saveOpts.pdfCompatible = false;
     saveOpts.compressed = true;
-    doc.saveAs(saveFile, saveOpts);
+    try {
+        doc.save();
+    } catch(eSave) {
+        doc.saveAs(saveFile, saveOpts);
+    }
 })();
 
 `;
@@ -664,21 +669,36 @@ function runExtendScript(jsxPath) {
 
 function verifyDocument() {
     const verifyScriptPath = path.join(os.tmpdir(), 'verify_doc.jsx');
-    const diagScript = `// Diagnostic text frame overset checker
+    const diagScript = `// Diagnostic text frame overset and auto-size checker
 var doc = app.activeDocument;
 var out = [];
+var autoSizeCount = 0;
 for (var i = 0; i < doc.textFrames.length; i++) {
     var tf = doc.textFrames[i];
-    var visibleChars = 0;
-    for (var l = 0; l < tf.lines.length; l++) {
-        visibleChars += tf.lines[l].characters.length;
-    }
-    var totalChars = tf.contents.length;
-    if (visibleChars < totalChars) {
-        out.push(tf.name + ": OVERSET (" + visibleChars + "/" + totalChars + " chars visible)");
+    if (tf.kind === TextType.AREATEXT) {
+        var visibleChars = 0;
+        for (var l = 0; l < tf.lines.length; l++) {
+            visibleChars += tf.lines[l].characters.length;
+        }
+        var totalChars = tf.contents.length;
+        if (visibleChars < totalChars) {
+            out.push(tf.name + ": OVERSET (" + visibleChars + "/" + totalChars + " chars visible)");
+        }
+
+        // Test dynamic auto-size responsiveness
+        var origText = tf.contents;
+        var h1 = tf.height;
+        tf.contents = origText + "\\rTestLine\\rTestLine";
+        var h2 = tf.height;
+        tf.contents = origText;
+        if (h2 > h1) {
+            autoSizeCount++;
+        } else {
+            out.push(tf.name + ": AUTO_SIZE_NOT_RESPONSIVE");
+        }
     }
 }
-out.length === 0 ? "ALL_TEXT_VISIBLE_OK" : out.join("\\n");
+out.length === 0 ? ("ALL_TEXT_VISIBLE_OK (" + autoSizeCount + " area frames verified with Auto-Size)") : out.join("\\n");
 `;
     fs.writeFileSync(verifyScriptPath, diagScript);
     const checkCmd = `osascript -e 'tell application "Adobe Illustrator" to do javascript (POSIX file "${verifyScriptPath}")'`;
