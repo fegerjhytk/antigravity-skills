@@ -1,7 +1,7 @@
 ---
 name: illustrator-journal-starter
-description: Sets up an unflattened, professional Design Starting Point (journal canvas) in Adobe Illustrator from a user brief via headless ExtendScript. Enforces strict verbatim copy preservation, zero image editing by the agent, zero silent borrowing of styling from other files, interactive parameter negotiation via ask_question, heading-only .ai naming, artboard-clipping of full-bleed images, in-place updates without clearing canvas, keeping documents open in memory without reopen cycles, non-destructive branching to a new artboard when user live edits diverge, and a two-tier Main Font vs. Sub-Font hierarchy with consistent sizes across all pages.
-version: 1.2.0
+description: Sets up an unflattened, professional Design Starting Point (journal canvas) in Adobe Illustrator from a user brief via headless ExtendScript. Enforces strict verbatim copy preservation, zero image editing by the agent, zero silent borrowing of styling from other files, interactive parameter negotiation via ask_question, heading-only .ai naming, artboard-clipping of full-bleed images, in-place updates without clearing canvas, keeping documents open in memory without reopen cycles, non-destructive branching to a new artboard when user live edits diverge, Area Type Options Auto-Size applied to all paragraph text frames, and a two-tier Main Font vs. Sub-Font hierarchy with consistent sizes across all pages.
+version: 1.3.0
 triggers:
   - "startup illustrator skill"
   - "design starting point"
@@ -23,13 +23,16 @@ Read the mandatory design invariants before executing:
 1. **Never Edit or Alter User Content**: Slide text must appear **100% verbatim**. Never shorten, rewrite, or hallucinate words.
 2. **Never Generate Vector Icons, Logos, or Decorative Shapes**: **STRICTLY ZERO VECTORS**. Never attempt to draw vector icons (pins, clocks, calendars, buildings), logos, monograms, badges, wireframes, or decorative card shapes. The agent's only job is placing verbatim text on the artboard and placing imagery.
 3. **Reference Design Placed Outside Artboard**: When a reference design/image is provided to replicate, place that reference image **OUTSIDE of the artboard** on the canvas/pasteboard (to the left: `abLeft - refW - 80`, matching artboard height `H`). This allows the user to visually cross-check and verify content accuracy side-by-side.
-4. **Continuous Paragraph Text (Never Split Related Copy into 2-3 Fragmented Parts)**:
+4. **Continuous Paragraph Text with Area Type Options Auto-Size (Never Split Related Copy into 2-3 Fragmented Parts)**:
    - **Text data near each other are part of each other**: Never break lines or artificially split cohesive text into two or three fragmented parts (no arbitrary SubText / MainHighlight splitting, and no separate point text frames for every individual line).
    - **Enter text continuously as a paragraph**: Related sentences, addresses, event specs, or bullet points must be entered as a single continuous paragraph text frame (using natural line breaks `\n` within the same frame). This keeps the typography cohesive, visually unified, and directly editable as a single paragraph.
+   - **Area Type Options Auto-Size Applied**: Every paragraph text frame must have **Auto Size** applied (`Type > Area Type Options... > [✔] Auto Size`). Its bounding height automatically calculates from the rendered lines and leading (`Math.ceil((lineCount * leading) + (fontSize * 0.5))`), eliminating overset text and redundant empty space. Additionally, Illustrator's native Auto-Size Type action (`adobe_SLOAreaTextDialog` key `1952539754` value 1) is executed on the frame so live typing or editing inside Illustrator automatically adjusts the frame height in real time.
 5. **All Text Placed on Artboard as Design**: Extract all verbatim text from the reference/brief and place it on the artboard cleanly formatted into editable, unflattened text frames reflecting the visual hierarchy (headlines, paragraphs, highlights, metrics).
 6. **Shortened Rapid Workflow (No Over-Understanding)**: Do not delay execution with lengthy multi-question negotiations when the user needs content extracted. Detect dimensions directly from the reference image via `sips`, default to clean modern typography (`Montserrat-Bold` + `Inter-Regular`), place the reference outside, lay out all text on the artboard, and finish in seconds.
-7. **Enforce In-Place Updates**: **"Do not delete or recreate entire layers or workspaces; update existing elements in-place by name or ID without clearing the canvas."**
-7. **Keep Documents Open in Memory**: **"Keep the target document open in memory throughout the execution; do not include application-closing commands or background reopen cycles."**
+7. **Keep File Open & Work Directly in Memory (Zero Closing & Zero Reopen Cycles)**:
+   - **Never close the user's file**: Never run `doc.close()`, `app.quit()`, or any closing commands. Keep the target document open and active in memory throughout the entire execution.
+   - **Never execute reopen cycles**: Do not close a file and reopen it from disk (`app.open()`) to refresh state. Work directly in the active open document window.
+   - **Work in active document**: If a target or project document is already open in Illustrator, adopt it immediately and perform all updates in-place.
 8. **Preserve User Live Edits & Create New Artboard on Divergence**:
    The user actively edits the Illustrator document during the design process.
    - **Never overwrite or revert changes the user has made.**
@@ -52,7 +55,7 @@ When the user provides a reference design image or brief:
 1. **Extract all verbatim copy**: Group into logical typographic blocks (Headline, Sub-details, Highlights, Key Data).
 2. **Detect aspect ratio automatically**: Use `sips -g pixelWidth -g pixelHeight <image>` if an image is attached.
 3. **Download / Place Reference Image Outside Artboard**: Place linked reference image at `[abLeft - refW - 80, abTop]`.
-4. **Place all text on the artboard as continuous paragraphs**: Keep related text data together as single continuous paragraph text frames (using natural line breaks `\n` within the same frame). Never break lines or artificially split cohesive copy into 2-3 fragmented parts.
+4. **Place all text on the artboard as continuous paragraphs with auto-sizing**: Keep related text data together as single continuous paragraph text frames (using natural line breaks `\n` within the same frame). Apply dynamic auto-sizing to every paragraph frame so its height snaps snugly to the content lines with native Auto-Size Type enabled. Never break lines or artificially split cohesive copy into 2-3 fragmented parts.
 5. **Zero Vectors**: Never create synthetic icons, logos, or cards.
 6. **Zero JPEG Exports**: Do not export or inspect JPEG previews.
 7. **Save .ai to Desktop & Open**: Save master `.ai` directly to `~/Desktop` and ensure it is active and open in Adobe Illustrator.

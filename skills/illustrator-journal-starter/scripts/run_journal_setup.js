@@ -291,25 +291,72 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
     var MAIN_FONT_SIZE  = ${opts.fontSizeMain};
     var MAIN_LEADING    = ${opts.leadingMain};
 
-    // 1. Locate open document or open/create without closing memory
+    // 1. Locate open document or work directly in active document without closing/opening cycles
     var doc = null;
     for (var d = 0; d < app.documents.length; d++) {
         if (app.documents[d].name.indexOf(FILE_TITLE) !== -1) {
             doc = app.documents[d];
-            app.activeDocument = doc;
             break;
         }
     }
-
+    if (!doc && app.documents.length > 0) {
+        // Work directly in the active open document to eliminate closing/reopening
+        doc = app.activeDocument;
+    }
     var saveFile = new File("${saveFilePath}");
     if (!doc) {
         if (saveFile.exists) {
             doc = app.open(saveFile);
-            app.activeDocument = doc;
         } else {
             doc = app.documents.add(DocumentColorSpace.RGB, W, H, NUM_SLIDES, DocumentArtboardLayout.Row, GAP, NUM_SLIDES);
         }
     }
+    app.activeDocument = doc;
+
+    // Pre-load Area Type Options Auto-Size action for instant execution
+    var actionFile = new File(Folder.temp + "/temp_autosize.aia");
+    var aiaPayload = [
+        "/version 3",
+        "/name [ 10",
+        "   54657374416374696f6e",
+        "]",
+        "/isOpen 1",
+        "/actionCount 1",
+        "/action-1 {",
+        "    /name [ 21",
+        "        53657420417265612054797065204f7074696f6e73",
+        "    ]",
+        "    /keyIndex 0",
+        "    /colorIndex 0",
+        "    /isOpen 0",
+        "    /eventCount 1",
+        "    /event-1 {",
+        "        /useRulersIn1stQuadrant 0",
+        "        /internalName (adobe_SLOAreaTextDialog)",
+        "        /localizedName [ 17",
+        "            417265612054797065204f7074696f6e73",
+        "        ]",
+        "        /isOpen 1",
+        "        /isOn 1",
+        "        /hasDialog 0",
+        "        /parameterCount 1",
+        "        /parameter-1 {",
+        "            /key 1952539754",
+        "            /showInPalette 4294967295",
+        "            /type (integer)",
+        "            /value 1",
+        "        }",
+        "    }",
+        "}"
+    ].join("\\n");
+    actionFile.open("w");
+    actionFile.write(aiaPayload);
+    actionFile.close();
+    var actionLoaded = false;
+    try {
+        app.loadAction(actionFile);
+        actionLoaded = true;
+    } catch(eActLoad) {}
 
     var colBlack = new RGBColor(); colBlack.red = 0; colBlack.green = 0; colBlack.blue = 0;
     var colWhite = new RGBColor(); colWhite.red = 255; colWhite.green = 255; colWhite.blue = 255;
@@ -515,43 +562,78 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
 
         var textColor = ${opts.darkTheme} ? colWhite : colBlack;
 
-        // 2. Sub-Font Text Frame (Part 1)
-        var tf1 = findItemByName(layerText, targetPrefix + "_SubText");
-        if (tf1) {
-            tf1.contents = s.part1;
-        } else {
-            var part1H   = Math.round(H * 0.16);
-            var part1Top = s.imgPath ? (abTop - Math.round(H * 0.52)) : (abTop - Math.round(H * 0.35));
-            var path1 = layerText.pathItems.rectangle(part1Top, abLeft + 80, W - 160, part1H);
-            tf1 = layerText.textFrames.areaText(path1);
-            tf1.name = targetPrefix + "_SubText";
-            tf1.contents = s.part1;
-        }
-        var ca1 = tf1.textRange.characterAttributes;
-        ca1.textFont = fontSub;
-        ca1.size = SUB_FONT_SIZE;
-        ca1.autoLeading = false;
-        ca1.leading = SUB_LEADING;
-        ca1.fillColor = textColor;
+        // Dynamic Auto-Sized Paragraph Helper
+        function createOrUpdateAutoSizedParagraph(container, name, left, top, width, defaultHeight, text, font, fontSize, leading, color, align) {
+            if (!text || text.length === 0) return { tf: null, height: 0 };
+            
+            var tf = findItemByName(container, name);
+            if (tf) {
+                tf.contents = text;
+            } else {
+                var p = container.pathItems.rectangle(top, left, width, defaultHeight);
+                tf = container.textFrames.areaText(p);
+                tf.name = name;
+                tf.contents = text;
+            }
 
-        // 3. Main Font Text Frame (Part 2 - Highlighted)
-        var tf2 = findItemByName(layerText, targetPrefix + "_MainHighlight");
-        if (tf2) {
-            tf2.contents = s.part2;
-        } else {
-            var part2H   = Math.round(H * 0.28);
-            var part2Top = (s.imgPath ? (abTop - Math.round(H * 0.52)) : (abTop - Math.round(H * 0.35))) - part1H - 20;
-            var path2 = layerText.pathItems.rectangle(part2Top, abLeft + 80, W - 160, part2H);
-            tf2 = layerText.textFrames.areaText(path2);
-            tf2.name = targetPrefix + "_MainHighlight";
-            tf2.contents = s.part2;
+            var ca = tf.textRange.characterAttributes;
+            if (font) ca.textFont = font;
+            ca.size = fontSize;
+            ca.autoLeading = false;
+            ca.leading = leading;
+            if (color) ca.fillColor = color;
+            if (align) tf.textRange.paragraphAttributes.justification = align;
+
+            // Auto-size calculation: measure rendered lines and apply snug height
+            var lineCount = Math.max(1, tf.lines.length);
+            var snugHeight = Math.ceil((lineCount * leading) + (fontSize * 0.5));
+
+            // Recreate frame to exact snug height so zero overset and zero empty space
+            if (Math.abs(snugHeight - defaultHeight) > 10 || snugHeight > defaultHeight) {
+                tf.remove();
+                var snugPath = container.pathItems.rectangle(top, left, width, snugHeight);
+                tf = container.textFrames.areaText(snugPath);
+                tf.name = name;
+                tf.contents = text;
+                
+                var caNew = tf.textRange.characterAttributes;
+                if (font) caNew.textFont = font;
+                caNew.size = fontSize;
+                caNew.autoLeading = false;
+                caNew.leading = leading;
+                if (color) caNew.fillColor = color;
+                if (align) tf.textRange.paragraphAttributes.justification = align;
+            }
+
+            // Apply native Illustrator Area Type Auto-Size
+            if (actionLoaded) {
+                try {
+                    doc.selection = [tf];
+                    app.doScript("Set Area Type Options", "TestAction");
+                } catch(eAction) {}
+            }
+
+            return { tf: tf, height: snugHeight };
         }
-        var ca2 = tf2.textRange.characterAttributes;
-        ca2.textFont = fontMain;
-        ca2.size = MAIN_FONT_SIZE;
-        ca2.autoLeading = false;
-        ca2.leading = MAIN_LEADING;
-        ca2.fillColor = textColor;
+
+        // 2. Sub-Font Text Frame (Part 1) with Auto-Size applied
+        var part1DefH = Math.round(H * 0.16);
+        var part1Top  = s.imgPath ? (abTop - Math.round(H * 0.52)) : (abTop - Math.round(H * 0.35));
+        var res1 = createOrUpdateAutoSizedParagraph(layerText, targetPrefix + "_SubText", abLeft + 80, part1Top, W - 160, part1DefH, s.part1, fontSub, SUB_FONT_SIZE, SUB_LEADING, textColor, Justification.LEFT);
+        var part1ActualH = res1.height;
+
+        // 3. Main Font Text Frame (Part 2 - Highlighted) with Auto-Size applied
+        var part2DefH = Math.round(H * 0.28);
+        var part2Top  = part1Top - (part1ActualH > 0 ? part1ActualH + 20 : 0);
+        var res2 = createOrUpdateAutoSizedParagraph(layerText, targetPrefix + "_MainHighlight", abLeft + 80, part2Top, W - 160, part2DefH, s.part2, fontMain, MAIN_FONT_SIZE, MAIN_LEADING, textColor, Justification.LEFT);
+    }
+
+    // Unload temporary action
+    if (actionLoaded) {
+        try {
+            app.unloadAction("TestAction", "");
+            actionFile.remove();
+        } catch(eUnload) {}
     }
 
     // High-speed in-place save: pdfCompatible = false cuts save time to < 1 second and avoids -1712 timeouts!

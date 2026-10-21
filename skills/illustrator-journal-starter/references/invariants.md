@@ -25,9 +25,11 @@ These rules are mandatory and non-negotiable for all journal canvas generations:
 - **Do not delete or recreate entire layers or workspaces; update existing elements in-place by name or ID without clearing the canvas.**
 - Target existing named elements (`<Slide_Name>_Photo`, `<Slide_Name>_SubText`, `<Slide_Name>_MainHighlight`) when updating an open document.
 
-## 6. Keep Documents Open in Memory
-- **Keep the target document open in memory throughout the execution; do not include application-closing commands or background reopen cycles.**
-- Never run `app.quit()`, never close active documents with `close(SaveOptions.DONOTSAVECHANGES)` while the user is actively working. Save in-place with `doc.save()` or `doc.saveAs(saveTarget, saveOpts)` while leaving the document active in the foreground viewport.
+## 6. Keep Documents Open in Memory (Zero Closing & Zero Reopen Cycles)
+- **Keep the target document open in memory throughout the execution; strictly eliminate closing and reopening files.**
+- Never run `app.quit()`, never close active documents with `close(SaveOptions.DONOTSAVECHANGES)` while the user is actively working.
+- **Zero Reopen Cycles**: Never close a file and reopen it from disk (`app.open()`) to refresh state. Work directly in the active open document in memory (`app.activeDocument`).
+- Save in-place with `doc.save()` or `doc.saveAs(saveTarget, saveOpts)` with `pdfCompatible = false` while leaving the document active in the foreground viewport. Keep the document open and ready for immediate editing.
 
 ## 7. Preserve User Live Edits & Branch to New Artboard on Divergence
 - The user actively makes changes inside Illustrator while work is underway.
@@ -43,9 +45,10 @@ These rules are mandatory and non-negotiable for all journal canvas generations:
 - When a background photo is placed to cover an artboard, clip it inside artboard bounds.
 - When a reference design is supplied to match copy against, place it **outside of the artboard** on the canvas/pasteboard.
 
-## 10. Continuous Paragraph Text (Never Split Related Copy into 2-3 Fragmented Parts)
+## 10. Continuous Paragraph Text with Auto-Sizing Applied (Never Split Related Copy into 2-3 Fragmented Parts)
 - **Text data near each other are part of each other**: Related sentences, address lines, event details, or clauses that visually or semantically belong together must **NEVER be broken into multiple fragmented text frames** (do not split into artificial Part 1 / Part 2 / Part 3 pieces, and do not create separate point text frames for each individual line).
 - **Keep as Continuous Cohesive Paragraphs**: Enter the copy into a single continuous text frame formatted as a cohesive paragraph (using natural line breaks `\n` within the same text frame where appropriate).
+- **Mandatory Area Type Options Auto-Size Applied**: Every paragraph text frame must have **Auto Size** applied (`Type > Area Type Options... > [✔] Auto Size`). The frame height dynamically calculates from the actual rendered lines and leading (`Math.ceil((lineCount * leading) + (fontSize * 0.5))`), snapping the bounding box snugly to the text with zero overset text and zero empty space. Furthermore, the native Illustrator Auto-Size Type action (`adobe_SLOAreaTextDialog` key `1952539754` value 1) is applied to the frame so live typing or editing in Illustrator automatically resizes the text box in real time.
 - This ensures the text looks identical to the design while remaining fully continuous, clean, and easily editable by the user without juggling disconnected floating text snippets.
 - **Shell Variable Safety (`$` Preservation)**: Always write the brief to a temp file using a single-quoted heredoc (`cat << 'EOF' > /tmp/brief.txt`) and pass `--brief-file /tmp/brief.txt` so currency amounts like `$18` are never expanded/stripped by bash/zsh.
 
