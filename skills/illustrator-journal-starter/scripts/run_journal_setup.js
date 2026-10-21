@@ -608,8 +608,12 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
             // Apply native Illustrator Area Type Auto-Size
             if (actionLoaded) {
                 try {
-                    doc.selection = [tf];
-                    app.doScript("Set Area Type Options", "TestAction");
+                    doc.selection = null;
+                    tf.selected = true;
+                    if (tf.textPath) {
+                        tf.textPath.selected = true;
+                    }
+                    app.doScript("AutoSize", "AreaType");
                 } catch(eAction) {}
             }
 
@@ -628,10 +632,13 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
         var res2 = createOrUpdateAutoSizedParagraph(layerText, targetPrefix + "_MainHighlight", abLeft + 80, part2Top, W - 160, part2DefH, s.part2, fontMain, MAIN_FONT_SIZE, MAIN_LEADING, textColor, Justification.LEFT);
     }
 
+    // Clear selection so nothing remains highlighted
+    try { doc.selection = null; } catch(eSel) {}
+
     // Unload temporary action
     if (actionLoaded) {
         try {
-            app.unloadAction("TestAction", "");
+            app.unloadAction("AreaType", "");
             actionFile.remove();
         } catch(eUnload) {}
     }
