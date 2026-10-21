@@ -1,7 +1,7 @@
 ---
 name: illustrator-journal-starter
 description: Sets up an unflattened, professional Design Starting Point (journal canvas) in Adobe Illustrator from a user brief via headless ExtendScript. Enforces strict verbatim copy preservation, zero image editing by the agent, zero silent borrowing of styling from other files, interactive parameter negotiation via ask_question, heading-only .ai naming, artboard-clipping of full-bleed images, in-place updates without clearing canvas, keeping documents open in memory without reopen cycles, non-destructive branching to a new artboard when user live edits diverge, Area Type Options Auto-Size applied to all paragraph text frames, and a two-tier Main Font vs. Sub-Font hierarchy with consistent sizes across all pages.
-version: 1.3.0
+version: 1.3.1
 triggers:
   - "startup illustrator skill"
   - "design starting point"

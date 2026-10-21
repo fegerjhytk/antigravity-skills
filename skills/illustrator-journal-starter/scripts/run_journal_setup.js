@@ -317,14 +317,14 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
     var actionFile = new File(Folder.temp + "/temp_autosize.aia");
     var aiaPayload = [
         "/version 3",
-        "/name [ 10",
-        "   54657374416374696f6e",
+        "/name [ 15",
+        "   4a6f75726e616c4175746f53697a65",
         "]",
         "/isOpen 1",
         "/actionCount 1",
         "/action-1 {",
-        "    /name [ 21",
-        "        53657420417265612054797065204f7074696f6e73",
+        "    /name [ 18",
+        "        53657441726561547970654f7074696f6e73",
         "    ]",
         "    /keyIndex 0",
         "    /colorIndex 0",
@@ -354,6 +354,7 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
     actionFile.close();
     var actionLoaded = false;
     try {
+        try { app.unloadAction("JournalAutoSize", ""); } catch(eUnl) {}
         app.loadAction(actionFile);
         actionLoaded = true;
     } catch(eActLoad) {}
@@ -610,14 +611,11 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
                 try {
                     doc.selection = null;
                     tf.selected = true;
-                    if (tf.textPath) {
-                        tf.textPath.selected = true;
-                    }
-                    app.doScript("AutoSize", "AreaType");
+                    app.doScript("SetAreaTypeOptions", "JournalAutoSize");
                 } catch(eAction) {}
             }
 
-            return { tf: tf, height: snugHeight };
+            return { tf: tf, height: tf.height };
         }
 
         // 2. Sub-Font Text Frame (Part 1) with Auto-Size applied
@@ -638,7 +636,7 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
     // Unload temporary action
     if (actionLoaded) {
         try {
-            app.unloadAction("AreaType", "");
+            app.unloadAction("JournalAutoSize", "");
             actionFile.remove();
         } catch(eUnload) {}
     }
