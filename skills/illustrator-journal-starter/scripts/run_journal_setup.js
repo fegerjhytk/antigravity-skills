@@ -598,7 +598,9 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
             ca.autoLeading = false;
             ca.leading = leading;
             if (color) ca.fillColor = color;
-            if (align) tf.textRange.paragraphAttributes.justification = align;
+            var pa = tf.textRange.paragraphAttributes;
+            if (align) pa.justification = align;
+            pa.hyphenation = true; // Always tick / enable hyphenate for paragraph text frames
 
             return { tf: tf, height: tf.height };
         }
