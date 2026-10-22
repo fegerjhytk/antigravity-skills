@@ -218,7 +218,41 @@ async function initWhatsApp() {
     const { connection, lastDisconnect, qr } = update;
     if (qr) {
       latestQr = qr;
-      log("New QR code generated. Run 'npm run pair' to scan.");
+      log("New QR code generated. Visit http://127.0.0.1:19876/qr to scan.");
+      try {
+        const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=350x350&data=${encodeURIComponent(qr)}`;
+        const htmlContent = `<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="20">
+  <title>Link WhatsApp</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background: #0f172a; color: #f8fafc; }
+    .card { background: #1e293b; padding: 2rem; border-radius: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.5); text-align: center; max-width: 420px; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.5rem; color: #25D366; }
+    p { color: #94a3b8; font-size: 0.95rem; line-height: 1.5; }
+    img { border-radius: 0.5rem; margin: 1.5rem 0; background: white; padding: 12px; }
+    ol { text-align: left; color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; }
+    .badge { display: inline-block; padding: 4px 10px; background: rgba(37, 211, 102, 0.15); color: #25D366; border-radius: 999px; font-size: 0.8rem; font-weight: 600; margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">WhatsApp Status</div>
+    <h1>Link Your WhatsApp</h1>
+    <p>Scan this QR code from your phone to connect.</p>
+    <img src="${qrImageUrl}" alt="WhatsApp QR Code" width="280" height="280" />
+    <ol>
+      <li>Open <strong>WhatsApp</strong> on your phone</li>
+      <li>Tap <strong>Settings</strong> &gt; <strong>Linked Devices</strong></li>
+      <li>Tap <strong>Link a Device</strong> and point your camera here</li>
+    </ol>
+  </div>
+</body>
+</html>`;
+        fs.writeFileSync(path.join(__dirname, "pair_qr.html"), htmlContent, "utf-8");
+      } catch (err) {}
     }
     if (connection === "open") {
       isConnected = true;
@@ -232,7 +266,17 @@ async function initWhatsApp() {
         log("Connection closed, reconnecting in 5s...");
         setTimeout(initWhatsApp, 5000);
       } else {
-        log("Logged out from WhatsApp. Re-pairing needed.");
+        log("Logged out from WhatsApp. Re-pairing needed. Purging stale auth and requesting new QR...");
+        try {
+          const files = fs.readdirSync(authDir);
+          for (const f of files) {
+            fs.rmSync(path.join(authDir, f), { recursive: true, force: true });
+          }
+          log("Cleared stale auth files. Restarting for fresh QR code in 2s...");
+          setTimeout(initWhatsApp, 2000);
+        } catch (e) {
+          log("Error clearing auth: " + e.message);
+        }
       }
     }
   });
@@ -295,7 +339,23 @@ initWhatsApp().catch((e) => log("Init error: " + e.message));
 const ipcServer = http.createServer(async (req, res) => {
   if (req.method === "GET" && req.url === "/status") {
     res.writeHead(200, { "Content-Type": "application/json" });
-    res.end(JSON.stringify({ connected: isConnected, authenticated: fs.existsSync(authDir) }));
+    res.end(JSON.stringify({ 
+      connected: isConnected, 
+      authenticated: fs.existsSync(authDir),
+      has_qr: Boolean(latestQr)
+    }));
+    return;
+  }
+
+  if (req.method === "GET" && req.url === "/qr") {
+    const htmlPath = path.join(__dirname, "pair_qr.html");
+    if (fs.existsSync(htmlPath)) {
+      res.writeHead(200, { "Content-Type": "text/html" });
+      res.end(fs.readFileSync(htmlPath));
+      return;
+    }
+    res.writeHead(200, { "Content-Type": "text/html" });
+    res.end(`<html><body style="font-family:sans-serif;text-align:center;padding:50px;background:#0f172a;color:#fff;"><h1>${isConnected ? "✅ WhatsApp is Connected!" : "Initializing... Refresh in a few seconds."}</h1><meta http-equiv="refresh" content="3"></body></html>`);
     return;
   }
 

@@ -172,19 +172,33 @@ class AppDelegate: NSObject, NSApplicationDelegate {
                 if let data = data,
                    let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
                    let connected = json["connected"] as? Bool {
+                    let hasQr = json["has_qr"] as? Bool ?? false
                     if connected {
                         self.statusMenuItem.title = "WhatsApp: Connected"
                         self.statusMenuItem.image = self.symbolImage("checkmark.circle.fill")
+                        self.statusMenuItem.action = #selector(self.checkConnectionHealth)
+                    } else if hasQr {
+                        self.statusMenuItem.title = "WhatsApp: Scan QR Code (Click here)"
+                        self.statusMenuItem.image = self.symbolImage("qrcode")
+                        self.statusMenuItem.action = #selector(self.openQrPage)
                     } else {
                         self.statusMenuItem.title = "WhatsApp: Standby (Auto-connects on send)"
                         self.statusMenuItem.image = self.symbolImage("circle.dotted")
+                        self.statusMenuItem.action = #selector(self.checkConnectionHealth)
                     }
                 } else {
                     self.statusMenuItem.title = "WhatsApp: Daemon Inactive (Click to test)"
                     self.statusMenuItem.image = self.symbolImage("exclamationmark.circle")
+                    self.statusMenuItem.action = #selector(self.checkConnectionHealth)
                 }
             }
         }.resume()
+    }
+
+    @objc func openQrPage() {
+        if let url = URL(string: "http://127.0.0.1:19876/qr") {
+            NSWorkspace.shared.open(url)
+        }
     }
 
     // MARK: - Animation

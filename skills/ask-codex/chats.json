@@ -1,5 +1,5 @@
 {
-  "activeProduct": "illustrator-export-whatsapp",
+  "activeProduct": "illustrator-journal-starter",
   "products": {
     "illustrator-export-whatsapp": {
       "product": "illustrator-export-whatsapp",
@@ -230,6 +230,220 @@
       "turnCount": 1,
       "historyFiles": [],
       "associatedFiles": []
+    },
+    "improve-existing-design": {
+      "product": "improve-existing-design",
+      "sessionId": "01a153bb-3c73-77a1-b1e1-b990378fa1b6",
+      "chatTitle": "Improve existing design",
+      "summary": "Discovered Codex session: \"Improve existing design\"",
+      "keywords": [
+        "improve",
+        "existing",
+        "design"
+      ],
+      "firstAsked": "2026-10-19T10:36:02.960154Z",
+      "lastAsked": "2026-10-19T10:36:02.960154Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "analyze-3d-letter-reference": {
+      "product": "analyze-3d-letter-reference",
+      "sessionId": "01a153c3-6030-7781-a7e1-b95ca864fb5e",
+      "chatTitle": "Analyze 3D letter reference",
+      "summary": "Discovered Codex session: \"Analyze 3D letter reference\"",
+      "keywords": [
+        "analyze",
+        "letter",
+        "reference"
+      ],
+      "firstAsked": "2026-10-19T10:46:08.985179Z",
+      "lastAsked": "2026-10-19T10:46:08.985179Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "convert-logo-to-transparent-png": {
+      "product": "convert-logo-to-transparent-png",
+      "sessionId": "01a15436-a0d7-7123-a252-2b9cd1dd1128",
+      "chatTitle": "Convert logo to transparent PNG",
+      "summary": "Discovered Codex session: \"Convert logo to transparent PNG\"",
+      "keywords": [
+        "convert",
+        "logo",
+        "transparent",
+        "png"
+      ],
+      "firstAsked": "2026-10-19T12:51:07.958896Z",
+      "lastAsked": "2026-10-19T12:51:07.958896Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "find-magnific-outline-icons": {
+      "product": "find-magnific-outline-icons",
+      "sessionId": "01a1545f-6b6d-7512-ad18-ba6d9d4f2f78",
+      "chatTitle": "Find Magnific outline icons",
+      "summary": "Discovered Codex session: \"Find Magnific outline icons\"",
+      "keywords": [
+        "find",
+        "magnific",
+        "outline",
+        "icons"
+      ],
+      "firstAsked": "2026-10-19T13:35:39.648414Z",
+      "lastAsked": "2026-10-19T13:35:39.648414Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "ai-enhancer-studio": {
+      "product": "ai-enhancer-studio",
+      "chatTitle": "Convert logo to transparent PNG",
+      "summary": "We are building 'AI Enhancer Studio' on macOS (Apple Silicon M2, PyTorch with MPS). It is a local web studio app with Fa...",
+      "keywords": [
+        "ai",
+        "enhancer",
+        "studio"
+      ],
+      "firstAsked": "2026-10-20T08:43:42.920Z",
+      "lastAsked": "2026-10-20T08:43:42.920Z",
+      "turnCount": 1,
+      "historyFiles": [
+        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-20T08-43-42-861Z.md"
+      ],
+      "associatedFiles": [
+        "/Users/deep/.gemini/antigravity/scratch/ai-enhancer-studio/.planning/ROADMAP.md",
+        "/Users/deep/.gemini/antigravity/scratch/ai-enhancer-studio/.planning/phases/01-local-inference-engine-weight-loaders/01-02-PLAN.md"
+      ]
+    },
+    "review-ai-enhancer-studio-plan": {
+      "product": "review-ai-enhancer-studio-plan",
+      "sessionId": "01a1587a-ed30-7ba0-905f-b14aecc58c53",
+      "chatTitle": "Review AI Enhancer Studio plan",
+      "summary": "Discovered Codex session: \"Review AI Enhancer Studio plan\"",
+      "keywords": [
+        "review",
+        "enhancer",
+        "studio",
+        "plan"
+      ],
+      "firstAsked": "2026-10-20T08:43:38.739394Z",
+      "lastAsked": "2026-10-20T08:43:38.739394Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "find-real-dubai-property-images": {
+      "product": "find-real-dubai-property-images",
+      "sessionId": "01a15ce1-4f47-7b81-8569-12672f0d8c9b",
+      "chatTitle": "Find real Dubai property images",
+      "summary": "Discovered Codex session: \"Find real Dubai property images\"",
+      "keywords": [
+        "find",
+        "real",
+        "dubai",
+        "property",
+        "images"
+      ],
+      "firstAsked": "2026-10-21T05:14:49.62713Z",
+      "lastAsked": "2026-10-21T05:14:49.62713Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "blog-images": {
+      "product": "blog-images",
+      "sessionId": "01a15ce1-4f47-7b81-8569-12672f0d8c9b",
+      "chatTitle": "Blog images",
+      "summary": "Discovered Codex session: \"Blog images\"",
+      "keywords": [
+        "blog",
+        "images"
+      ],
+      "firstAsked": "2026-10-21T16:50:23.4687Z",
+      "lastAsked": "2026-10-21T16:50:23.4687Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "royal-d-letter": {
+      "product": "royal-d-letter",
+      "sessionId": "01a153c3-6030-7781-a7e1-b95ca864fb5e",
+      "chatTitle": "Royal #D Letter",
+      "summary": "Discovered Codex session: \"Royal #D Letter\"",
+      "keywords": [
+        "royal",
+        "letter"
+      ],
+      "firstAsked": "2026-10-21T16:51:08.228733Z",
+      "lastAsked": "2026-10-21T16:51:08.228733Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "royal-3d-letter": {
+      "product": "royal-3d-letter",
+      "sessionId": "01a153c3-6030-7781-a7e1-b95ca864fb5e",
+      "chatTitle": "Royal 3D Letter",
+      "summary": "Discovered Codex session: \"Royal 3D Letter\"",
+      "keywords": [
+        "royal",
+        "letter"
+      ],
+      "firstAsked": "2026-10-21T16:51:13.488665Z",
+      "lastAsked": "2026-10-21T16:51:13.488665Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "improver": {
+      "product": "improver",
+      "sessionId": "01a153bb-3c73-77a1-b1e1-b990378fa1b6",
+      "chatTitle": "Improver",
+      "summary": "Discovered Codex session: \"Improver\"",
+      "keywords": [
+        "improver"
+      ],
+      "firstAsked": "2026-10-21T16:52:48.302844Z",
+      "lastAsked": "2026-10-21T16:52:48.302844Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "after-animate": {
+      "product": "after-animate",
+      "sessionId": "01a14648-e51e-7e10-ba9b-1531eff09984",
+      "chatTitle": "after animate",
+      "summary": "Discovered Codex session: \"after animate\"",
+      "keywords": [
+        "after",
+        "animate"
+      ],
+      "firstAsked": "2026-10-21T16:53:28.989378Z",
+      "lastAsked": "2026-10-21T16:53:28.989378Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "illustrator-journal-starter": {
+      "product": "illustrator-journal-starter",
+      "chatTitle": "Find Canva upload-to-design workflow",
+      "summary": "In Adobe Illustrator (macOS) via ExtendScript / JavaScript:\nHow do you reliably turn ON the native 'Auto Size' checkbox ...",
+      "keywords": [
+        "illustrator",
+        "journal",
+        "starter"
+      ],
+      "firstAsked": "2026-10-21T17:24:34.590Z",
+      "lastAsked": "2026-10-21T17:24:34.590Z",
+      "turnCount": 1,
+      "historyFiles": [
+        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-21T17-24-34-528Z.md"
+      ],
+      "associatedFiles": [
+        "/Users/deep/.gemini/config/skills/illustrator-journal-starter/scripts/run_journal_setup.js"
+      ]
     }
   }
 }

@@ -7,7 +7,7 @@
  * 1. Parallel asset downloader & web resolver (Google Drive, Framer CMS, Lisa Kristine, direct URLs).
  * 2. Direct native image placement (.jpg / .png in ~/Downloads) — ZERO .psd conversion and ZERO image editing.
  * 3. Never embeds raster images (keeps native images linked).
- * 4. Fast ExtendScript execution: `pdfCompatible = false` for <1s document saves (zero AppleEvent timeouts).
+ * 4. Fast ExtendScript execution: `pdfCompatible = true; compressed = true;` (enables macOS Finder QuickLook previews).
  * 5. Robust clause tokenizer for (01):, em-dashes, and full stops with 100% verbatim copy preservation,
  *    automatically stripping inline image-editing notes on image URL lines.
  * 6. Automated overset text verification.
@@ -503,13 +503,13 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
                         pItem.name = targetPrefix + "_ReferenceOutside";
                         var origW = pItem.width;
                         var origH = pItem.height;
-                        var scale = H / origH;
-                        var newW = origW * scale;
-                        var newH = H;
+                        var scale = W / origW;
+                        var newW = W;
+                        var newH = origH * scale;
                         pItem.width  = newW;
                         pItem.height = newH;
-                        pItem.left   = abLeft - newW - 80;
-                        pItem.top    = abTop;
+                        pItem.left   = abLeft;
+                        pItem.top    = abTop + newH + 80; // Aligned directly above each matching artboard
                     }
                 } else {
                     var existingGroup = findItemByName(layerImages, targetPrefix + "_ClippedPhoto") ||
@@ -644,9 +644,9 @@ app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;
         } catch(eUnload) {}
     }
 
-    // High-speed in-place save: pdfCompatible = false cuts save time to < 1 second and avoids -1712 timeouts!
+    // High-speed in-place save: pdfCompatible = true enables macOS Finder QuickLook previews & thumbnails!
     var saveOpts = new IllustratorSaveOptions();
-    saveOpts.pdfCompatible = false;
+    saveOpts.pdfCompatible = true;
     saveOpts.compressed = true;
     try {
         doc.save();

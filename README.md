@@ -1,6 +1,6 @@
 # Antigravity Workspace Configuration & Custom Extensions
 
-Complete backup of custom Skills, MCP Servers, Agent Rules, Plugins, and Sidecars for Antigravity.
+Complete backup of custom Skills, Third-Party Agent Skills, MCP Servers, Agent Rules, Plugins, and Sidecars for Antigravity.
 
 Author: Deepanshu Kumar (<deepaanshukumar@gmail.com>)  
 GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
@@ -11,13 +11,14 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 
 ```
 .
-├── skills/          # Custom agent skills and workflows (11 skills)
-├── rules/           # Custom behavioral rules (WhatsApp, Magnific, Downloads)
-├── mcp_config.json  # MCP server configurations (Blender, Canva, Instagram, Flow, etc.)
-├── mcp-schemas/     # Tool JSON schemas and API definitions for MCP servers
-├── plugins/         # Source code for custom and installed plugins
-├── sidecars/        # Custom sidecar panel definitions (e.g., Daily Creative Digest)
-└── config.json      # Antigravity plugin and system configurations
+├── skills/              # Custom agent skills and workflows (16 skills)
+├── third-party-skills/  # Third-party agent skills & testing suites (63 skills)
+├── rules/               # Custom behavioral rules (WhatsApp, Magnific, Illustrator, Downloads)
+├── mcp_config.json      # MCP server configurations (Blender, Canva, Instagram, Flow, etc.)
+├── mcp-schemas/         # Tool JSON schemas and API definitions for MCP servers
+├── plugins/             # Source code for custom and installed plugins
+├── sidecars/            # Custom sidecar panel definitions (e.g., Daily Creative Digest)
+└── config.json          # Antigravity plugin and system configurations
 ```
 
 ---
@@ -26,19 +27,36 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 
 - **`after-effects-puppet-animations`**: Prepare and animate Illustrator artwork in Adobe After Effects with flow choreography.
 - **`ask-codex`**: Bridge to OpenAI Codex in ChatGPT macOS desktop app for architecture and debugging consultations.
+- **`banana-pro-director-30`**: Cinematic image generation and creative direction via Nano Banana Pro 3.0.
 - **`canva-illustrator-uploader`**: Automated optimization of Adobe Illustrator files with live typography sync directly to Canva.
+- **`character-builder`**: Interactive character bible, character prompt engineering, and visual consistency builder.
+- **`cinema-director-v3`**: Cinematic film directing, shot breakdown, prompt choreography, and camera direction.
 - **`compact-vcard-generator`**: Headless ExtendScript generation of 85x55mm 2-sided visiting cards in Illustrator.
 - **`design-starting-point`**: Design system starter workflows and baseline assets.
+- **`illustrator-editor`**: Direct manipulation, layer management, and live editing of Adobe Illustrator artboards.
 - **`illustrator-export-whatsapp`**: Native menubar and script exporter for sending Illustrator artboards to WhatsApp contacts.
-- **`illustrator-journal-starter`**: Automated setup of editorial journals and multi-page layouts in Adobe Illustrator.
+- **`illustrator-journal-starter`**: Automated setup of editorial journals and multi-page layouts in Adobe Illustrator with auto-sizing and hyphenation.
 - **`improver`**: Layout and graphic refinement workflows for Illustrator artwork.
 - **`instagram-publisher`**: Multi-account Instagram publisher with ratio enforcement and native caption paste injection.
 - **`pub-perk-animation`**: Automated 10-second product animation choreography in Adobe After Effects.
 - **`recreate-image-in-illustrator`**: Precise image-to-vector reconstruction with live editable text frames.
+- **`story-bible-builder`**: World-building, lore management, and cinematic story bible generation.
 
 ---
 
-## 2. MCP Servers & Integrations (`mcp_config.json` & `mcp-schemas/`)
+## 2. Third-Party Agent Skills (`third-party-skills/`)
+
+A library of 63 specialized developer, architecture, security, and testing skills:
+- **Frameworks & Languages**: `nextjs-app-router-patterns`, `nextjs-best-practices`, `react-best-practices`, `react-patterns`, `typescript-expert`, `javascript-pro`, `nodejs-best-practices`, `shadcn`, `tailwind-patterns`, `build-ui`.
+- **AI & LLM Architecture**: `ai-agents-architect`, `agent-evaluation`, `agent-evaluation-reporting`, `agent-memory-systems`, `agent-harness-fault-injection`, `langfuse`, `langgraph`, `llm-app-patterns`, `llm-evaluation`, `prompt-caching`, `prompt-engineering`, `rag-engineer`, `rag-implementation`, `context-window-management`.
+- **Testing & QA**: `e2e-testing-patterns`, `playwright-skill`, `browser-automation`, `webapp-testing`, `test-driven-development`, `test-fixing`, `testing-patterns`, `python-testing-patterns`, `k6-load-testing`, `api-contract-testing`.
+- **Security & Penetration Testing**: `security-auditor`, `threat-modeling-expert`, `vulnerability-scanner`, `web-security-testing`, `api-security-testing`, `burp-suite-testing`, `cloud-penetration-testing`, `ethical-hacking-methodology`, `linux-privilege-escalation`, `sast-configuration`, `top-web-vulnerabilities`, `skill-security-audit`.
+- **Auditing & Accessibility**: `accessibility-compliance-accessibility-audit`, `ui-a11y`, `screen-reader-testing`, `seo-audit`, `code-review-checklist`, `concise-planning`, `form-cro`, `lint-and-validate`, `systematic-debugging`.
+- **Tooling & MCP**: `mcp-builder`, `mcp-tool-developer`, `ci-cd-and-automation`, `git-pushing`.
+
+---
+
+## 3. MCP Servers & Integrations (`mcp_config.json` & `mcp-schemas/`)
 
 - **`blender-mcp`**: Live two-way Blender automation and 3D rendering.
 - **`canva`**: Multi-account Canva asset management, background remover, and design generation.
@@ -51,9 +69,11 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 
 ---
 
-## 3. Custom Agent Rules (`rules/`)
+## 4. Custom Agent Rules (`rules/`)
 
 - `fast_download.md`: Headless fast asset acquisition guidelines.
+- `illustrator-editor.md`: Safe in-place editing workflows for open Illustrator documents.
+- `illustrator-journal-starter.md`: Rules for editorial journal setup and native auto-size controls.
 - `illustrator-whatsapp.md`: Strict rules for exporting and sending Illustrator artboards to WhatsApp.
 - `magnific.md`: In-place vector placement and smart palette-matching guidelines.
 - `whatsapp.md`: Direct contact communication rules.

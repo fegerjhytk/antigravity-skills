@@ -1,6 +1,6 @@
 ---
 name: illustrator-journal-starter
-description: Sets up an unflattened, professional Design Starting Point (journal canvas) in Adobe Illustrator from a user brief via headless ExtendScript. Enforces strict verbatim copy preservation, zero image editing by the agent, zero silent borrowing of styling from other files, interactive parameter negotiation via ask_question, heading-only .ai naming, artboard-clipping of full-bleed images, in-place updates without clearing canvas, keeping documents open in memory without reopen cycles, non-destructive branching to a new artboard when user live edits diverge, Area Type Options Auto-Size applied to all paragraph text frames, always-ticked hyphenation for paragraph text, and a two-tier Main Font vs. Sub-Font hierarchy with consistent sizes across all pages.
+description: Sets up an unflattened, professional Design Starting Point (journal canvas) in Adobe Illustrator from a user brief via headless ExtendScript. Enforces strict verbatim copy preservation, zero image editing by the agent, zero silent borrowing of styling from other files, interactive parameter negotiation via ask_question, heading-only .ai naming, artboard-clipping of full-bleed images, in-place updates without clearing canvas, keeping documents open in memory without reopen cycles, non-destructive branching to a new artboard when user live edits diverge, Area Type Options Auto-Size applied to all paragraph text frames, always-ticked hyphenation for paragraph text, mandatory per-slide reference placement outside each matching artboard whenever a reference link is provided, and a two-tier Main Font vs. Sub-Font hierarchy with consistent sizes across all pages.
 version: 1.3.2
 triggers:
   - "startup illustrator skill"
@@ -22,7 +22,16 @@ Read the mandatory design invariants before executing:
 ### Strict Invariants Summary:
 1. **Never Edit or Alter User Content**: Slide text must appear **100% verbatim**. Never shorten, rewrite, or hallucinate words.
 2. **Never Generate Vector Icons, Logos, or Decorative Shapes**: **STRICTLY ZERO VECTORS**. Never attempt to draw vector icons (pins, clocks, calendars, buildings), logos, monograms, badges, wireframes, or decorative card shapes. The agent's only job is placing verbatim text on the artboard and placing imagery.
-3. **Reference Design Placed Outside Artboard**: When a reference design/image is provided to replicate, place that reference image **OUTSIDE of the artboard** on the canvas/pasteboard (to the left: `abLeft - refW - 80`, matching artboard height `H`). This allows the user to visually cross-check and verify content accuracy side-by-side.
+3. **Per-Slide Reference Placement Outside Artboards (ALWAYS According to Slide)**:
+   > [!IMPORTANT]
+   > **MANDATORY INVARIANT**: If a reference link or image set is provided (e.g., an Instagram carousel, web URL, or multiple reference images), you **HAVE TO PLACE IT OUTSIDE OF THE ARTBOARD ACCORDING TO SLIDE ALWAYS**.
+   - **Slide-by-Slide 1:1 Mapping**:
+     - Slide 1 reference -> Placed outside Artboard 1 (`Slide_01_ReferenceOutside`, aligned directly above the artboard: `left = abLeft`, `top = abTop + refH + 80`, scaled to match artboard width `W`).
+     - Slide 2 reference -> Placed outside Artboard 2 (`Slide_02_ReferenceOutside`, aligned directly above Artboard 2).
+     - Slide 3 reference -> Placed outside Artboard 3 (`Slide_03_ReferenceOutside`, aligned directly above Artboard 3).
+     - Slide `N` reference -> Placed outside Artboard `N` (`Slide_N_ReferenceOutside`, aligned directly above Artboard `N`).
+   - **Never place only Slide 1** when a multi-slide carousel reference is given.
+   - Every single slide must have its matching reference design placed right outside its artboard so the user can visually cross-check and verify content slide-by-slide.
 4. **Continuous Paragraph Text with Area Type Options Auto-Size & Hyphenate Enabled**:
    - **Text data near each other are part of each other**: Never break lines or artificially split cohesive text into two or three fragmented parts (no arbitrary SubText / MainHighlight splitting, and no separate point text frames for every individual line).
    - **Enter text continuously as a paragraph**: Related sentences, addresses, event specs, or bullet points must be entered as a single continuous paragraph text frame (using natural line breaks `\n` within the same frame). This keeps the typography cohesive, visually unified, and directly editable as a single paragraph.
@@ -41,7 +50,7 @@ Read the mandatory design invariants before executing:
 9. **Brief Heading = File Name Only**: The brief's title/heading is used exclusively as the `.ai` master file name on Desktop, never placed onto Artboard 1.
 10. **Clean Two-Layer Canvas Architecture**: Layer 1 (`Images`) at the bottom (for linked reference/background images) and Layer 2 (`Text`) at the top (clean, editable unflattened area & point text frames). Strictly zero synthetic vector shapes, icons, or badges.
 11. **Direct Native Image Placement (`~/Downloads` — No `.PSD` Conversion)**: Download images directly into `~/Downloads` in their native format (`.jpg`, `.png`) and place them directly into Illustrator as linked files without converting to `.psd` or running image processing commands.
-12. **High-Speed Execution (<1s ExtendScript)**: Sets `UserInteractionLevel.DONTDISPLAYALERTS`, uses `app.activeDocument = doc` instead of `doc.activate()`, and saves with `pdfCompatible = false` for instant `<1s` saves.
+12. **High-Speed Execution with Finder Previews**: Sets `UserInteractionLevel.DONTDISPLAYALERTS`, uses `app.activeDocument = doc`, and saves with `pdfCompatible = true; compressed = true;` so macOS Finder QuickLook previews and icon thumbnails always render the actual design.
 13. **Strict Zero-Drive & No JPEG Exports (Save .ai to Desktop & Keep Open)**:
     - **Never generate or export JPEG previews** (`~/Desktop/Output`). The user explicitly does NOT want JPEG outputs.
     - **Only save the master `.ai` file directly to Desktop** (`~/Desktop/<FileName>.ai`).
@@ -55,7 +64,7 @@ Read the mandatory design invariants before executing:
 When the user provides a reference design image or brief:
 1. **Extract all verbatim copy**: Group into logical typographic blocks (Headline, Sub-details, Highlights, Key Data).
 2. **Detect aspect ratio automatically**: Use `sips -g pixelWidth -g pixelHeight <image>` if an image is attached.
-3. **Download / Place Reference Image Outside Artboard**: Place linked reference image at `[abLeft - refW - 80, abTop]`.
+3. **Download / Place Reference Images Outside Artboards (Per Slide)**: Extract all slides from the reference link/set and place each reference image outside its matching artboard (aligned directly above: `[abLeft, abTop + refH + 80]`, matching artboard width `W`).
 4. **Place all text on the artboard as continuous paragraphs with auto-sizing**: Keep related text data together as single continuous paragraph text frames (using natural line breaks `\n` within the same frame). Apply dynamic auto-sizing to every paragraph frame so its height snaps snugly to the content lines with native Auto-Size Type enabled. Never break lines or artificially split cohesive copy into 2-3 fragmented parts.
 5. **Zero Vectors**: Never create synthetic icons, logos, or cards.
 6. **Zero JPEG Exports**: Do not export or inspect JPEG previews.
@@ -85,7 +94,7 @@ node ~/.gemini/config/skills/illustrator-journal-starter/scripts/run_journal_set
 - If the document is already open, work directly in memory (`app.activeDocument = doc`) without closing or reopening.
 - Update elements in-place by name (`<Slide_Name>_SubText`, `<Slide_Name>_MainHighlight`, `<Slide_Name>_Photo`).
 - If the user has manually repositioned or changed an artboard, do not wipe it — create a new artboard directly below the original artboard (`rect[3] - GAP`, staying safely inside Illustrator's `±8192 pt` canvas limit) to keep the user's edits completely safe.
-- Set `saveOpts.pdfCompatible = false; saveOpts.compressed = true;` for instant (`<1s`) background saving to `~/Desktop` without AppleScript timeout issues.
+- Set `saveOpts.pdfCompatible = true; saveOpts.compressed = true;` to guarantee macOS Finder thumbnails and Spacebar QuickLook previews display the artwork cleanly.
 
 ### Step 3: Automated Overset Text Verification
 - The runner inspects all text frames across all artboards:

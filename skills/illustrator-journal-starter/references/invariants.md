@@ -12,9 +12,17 @@ These rules are mandatory and non-negotiable for all journal canvas generations:
 - The user handles all graphic/vector design. The skill/agent must NEVER generate synthetic vector illustrations or icons.
 - Only place typography (clean, unflattened, editable text frames) and imagery.
 
-## 3. Reference Design Placement Outside the Artboard
-- When a reference design image is provided to replicate, **place the reference image OUTSIDE of the artboard** on the canvas/pasteboard (to the left: `abLeft - refW - 80`, scaled to match artboard height `H`).
-- This allows the user to visually cross-check and verify content accuracy side-by-side.
+## 3. Per-Slide Reference Placement Outside Artboards (ALWAYS According to Slide)
+> [!IMPORTANT]
+> **STRICT INVARIANT: If the user provides a link for reference, you HAVE TO PLACE IT OUTSIDE OF THE ARTBOARD ACCORDING TO SLIDE ALWAYS.**
+- **Slide-by-Slide 1:1 Mapping**:
+  - When a reference design link or image set is provided (e.g., an Instagram carousel, multi-slide link, or collection of reference images), **ALWAYS extract each individual reference slide and place it outside of its corresponding artboard**.
+  - Slide 1 reference -> Placed outside Artboard 1 (`Slide_01_ReferenceOutside`, aligned directly above the artboard: `left = abLeft`, `top = abTop + refH + 80`, scaled to match artboard width `W`).
+  - Slide 2 reference -> Placed outside Artboard 2 (`Slide_02_ReferenceOutside`, aligned directly above Artboard 2).
+  - Slide 3 reference -> Placed outside Artboard 3 (`Slide_03_ReferenceOutside`, aligned directly above Artboard 3).
+  - Slide `N` reference -> Placed outside Artboard `N` (`Slide_N_ReferenceOutside`, aligned directly above Artboard `N`).
+  - **Never place only a single slide's reference** when a multi-slide carousel reference is given.
+  - This allows the user to visually cross-check and verify content accuracy slide-by-slide directly against each respective artboard.
 - All extracted text must be placed **on the artboard** as editable typography reflecting the design's visual hierarchy.
 
 ## 4. Rapid Shortened Execution (No Over-Understanding Delays)
@@ -29,7 +37,7 @@ These rules are mandatory and non-negotiable for all journal canvas generations:
 - **Keep the target document open in memory throughout the execution; strictly eliminate closing and reopening files.**
 - Never run `app.quit()`, never close active documents with `close(SaveOptions.DONOTSAVECHANGES)` while the user is actively working.
 - **Zero Reopen Cycles**: Never close a file and reopen it from disk (`app.open()`) to refresh state. Work directly in the active open document in memory (`app.activeDocument`).
-- Save in-place with `doc.save()` or `doc.saveAs(saveTarget, saveOpts)` with `pdfCompatible = false` while leaving the document active in the foreground viewport. Keep the document open and ready for immediate editing.
+- Save in-place with `doc.save()` or `doc.saveAs(saveTarget, saveOpts)` with `pdfCompatible = true; compressed = true;` so macOS Finder QuickLook previews and icon thumbnails render the design artwork cleanly. Keep the document open and ready for immediate editing.
 
 ## 7. Preserve User Live Edits & Branch to New Artboard on Divergence
 - The user actively makes changes inside Illustrator while work is underway.
@@ -66,7 +74,7 @@ These rules are mandatory and non-negotiable for all journal canvas generations:
 ## 12. High-Speed Execution (<1s ExtendScript) & AppleEvent Timeout Prevention
 - Set `app.userInteractionLevel = UserInteractionLevel.DONTDISPLAYALERTS;` and use `app.activeDocument = doc;` instead of `doc.activate();` so background AppleEvents never block in macOS `aeInteractWithUser`.
 - Skip relinking `existingImg.file = imgFile` during in-place updates if `existingImg.file.fsName === imgFile.fsName`.
-- When saving master `.ai` files via ExtendScript, set `saveOpts.pdfCompatible = false; saveOpts.compressed = true;`. This drops document save time from ~90s to **< 1s**, prevents AppleEvent `-1712` timeouts, and keeps `.ai` file size lightweight (~900KB instead of 35MB+).
+- When saving master `.ai` files via ExtendScript, set `saveOpts.pdfCompatible = true; saveOpts.compressed = true;`. This guarantees macOS Finder thumbnails and Spacebar QuickLook previews display the artwork cleanly without the blank "saved without PDF Content" warning, while keeping document saves fast (~1-3s).
 - Download all assets in parallel before invoking ExtendScript, and reuse existing files in `~/Downloads` if already downloaded.
 
 ## 13. Strictly Zero JPEG Exports (Save Master .ai to Desktop & Keep Open)
