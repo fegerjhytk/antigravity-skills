@@ -1,0 +1,109 @@
+{
+  "quotation_no": "VC/SAE/2026/031",
+  "date": "14-Sep-2026",
+  "currency": "INR",
+  "vendor": {
+    "header_brand": "VANDANA CREATION",
+    "name": "Vandana Creation",
+    "address_lines": [
+      "RZK-36C, KH No.303-304, First Floor,",
+      "Gali No.2B, Kamal Park, New Delhi- 110045",
+      "Delhi - 110045, India"
+    ],
+    "gstin_state": "GSTIN/UIN: 07BAIPS5300L1ZI  |  State: Delhi (07)",
+    "email": "vandanacreation9@gmail.com"
+  },
+  "client": {
+    "name": "SAE Global Private Limited",
+    "address_lines": [
+      "Plot No.250, Kundli Industrial Area, Phase-V",
+      "Sector-53, District-Sonipat",
+      "Haryana - 131028, India"
+    ],
+    "gstin_state": "GSTIN/UIN: 06ABLCS2636M1ZW  |  State: Haryana (06)"
+  },
+  "service_heading": "PRODUCT CREATIVE DESIGN & VIDEO SERVICES",
+  "service_subheading": "Total Work Completed (Itemized Deliverables)",
+  "items": [
+    {
+      "no": "01",
+      "description": "Zigma Alpha Dry Iron - Product Post and Video Included (Trial)",
+      "qty": 1,
+      "rate": 0,
+      "amount": 0,
+      "is_trial": true
+    },
+    {
+      "no": "02",
+      "description": "Zigma Brut Dry Iron - Product Post and Video Included (Trial)",
+      "qty": 1,
+      "rate": 0,
+      "amount": 0,
+      "is_trial": true
+    },
+    {
+      "no": "03",
+      "description": "ZIGMA Immersion Heater Promo - Product Post and Video Included (300+1800)",
+      "qty": 1,
+      "rate": 2100,
+      "amount": 2100,
+      "is_trial": false
+    },
+    {
+      "no": "04",
+      "description": "ZIGMA Heater Promo 9:16 - Product Post and Video Included (300+1800)",
+      "qty": 1,
+      "rate": 2100,
+      "amount": 2100,
+      "is_trial": false
+    },
+    {
+      "no": "05",
+      "description": "Zigma Quartz Heater Promo 9:16 (v2) - Product Post and Video Included (300+1800)",
+      "qty": 1,
+      "rate": 2100,
+      "amount": 2100,
+      "is_trial": false
+    },
+    {
+      "no": "06",
+      "description": "Z-06 Room Heater Promo (16:9 Landscape) - Product Post and Video Included (300+1800)",
+      "qty": 1,
+      "rate": 2100,
+      "amount": 2100,
+      "is_trial": false
+    },
+    {
+      "no": "07",
+      "description": "Ganesh Chaturthi - Festival Creative Post",
+      "qty": 1,
+      "rate": 400,
+      "amount": 400,
+      "is_trial": false
+    }
+  ],
+  "pricing_notes": [
+    "Videos above 50 sec will be quoted separately based on duration, number of scenes, and complexity.",
+    "Zigma Alpha Dry Iron & Zigma Brut Dry Iron (Posts + Videos) are provided as complimentary Trial deliverables at 0.",
+    "Rates above are exclusive of GST; applicable taxes will be charged as required."
+  ],
+  "terms": [
+    "Minimum turnaround: 1 day per creative, depending on the work.",
+    "Work will be started after receiving the required product images, content, references, and instructions.",
+    "Reasonable revisions are included. Any major changes or additional requirements can be discussed separately.",
+    "For urgent requirements, please discuss the timeline in advance.",
+    "Payment terms: As mutually agreed."
+  ],
+  "bank_details": {
+    "bank_name": "BANK OF BARODA",
+    "account_no": "07920200001811",
+    "branch": "NARAINA, DELHI-110028",
+    "ifsc": "BARB0INDNAR"
+  },
+  "signatory": {
+    "company_title": "FOR VANDANA CREATION",
+    "signatory_title": "Authorised Signatory",
+    "signature_image_path": "assets/signature.png"
+  },
+  "footer_text": "This is a Computer Generated Quotation"
+}

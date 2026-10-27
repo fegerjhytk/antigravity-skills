@@ -11,7 +11,7 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 
 ```
 .
-├── skills/              # Custom agent skills and workflows (16 skills)
+├── skills/              # Custom agent skills and workflows (24 skills)
 ├── third-party-skills/  # Third-party agent skills & testing suites (63 skills)
 ├── rules/               # Custom behavioral rules (WhatsApp, Magnific, Illustrator, Downloads)
 ├── mcp_config.json      # MCP server configurations (Blender, Canva, Instagram, Flow, etc.)
@@ -42,6 +42,14 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 - **`recreate-image-in-illustrator`**: Precise image-to-vector reconstruction with live editable text frames.
 - **`story-bible-builder`**: World-building, lore management, and cinematic story bible generation.
 
+- **`illustrator-print-friendly-redesign`**: Automatically redesigns multi-page presentations or handbooks to be print-friendly for any color palette.
+- **`klm-design-skill`**: Corporate KLM & Air France presentations, wayfinding, fare options, and automated layouts in Adobe Illustrator.
+- **`manual-maker`**: Creates professional multi-page product instruction manuals and automated layouts in Adobe Illustrator.
+- **`powerpoint-image-sync`**: Automatically places images from any specified folder onto sequenced blank PowerPoint slides.
+- **`quotation-maker`**: Creates pixel-perfect commercial design & video service quotations and invoices in PDF format.
+- **`realistic-image-prompts`**: Create generation-ready prompts for photographic, natural-looking human portraits.
+- **`zigma-commercial-video-production`**: 9:16 mobile commercial product videos in After Effects with 3D callout badges, wave buoyancy, and Foley sound.
+- **`zigma-start-opener-video`**: ExtendScript workflows, timeline comp builders, and opener choreography for Zigma product commercial videos.
 ---
 
 ## 2. Third-Party Agent Skills (`third-party-skills/`)

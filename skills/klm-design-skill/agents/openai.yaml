@@ -1,0 +1,5 @@
+interface:
+  display_name: "KLM & Air France Design Skill"
+  short_description: "Create and redesign KLM & Air France presentations, newsletters, commercial boards, and wayfinding."
+  brand_color: "#071C5C"
+  default_prompt: "Use $klm-design-skill to apply the official KLM & Air France dual-brand design system with sharp geometry, 3-tier typography, and curved header ribbons directly in Adobe Illustrator."
