@@ -10,14 +10,14 @@ This document details the refined architecture, compact format guidelines, and w
 | :--- | :--- |
 | **Automation Name** | Antigravity Daily Productivity & Updates Coach |
 | **Sidecar ID** | `antigravity-daily-coach` |
-| **Execution Schedule** | Daily at **9:00 AM IST** (`CRON_TZ=Asia/Kolkata 0 9 * * *`) |
+| **Execution Schedule** | Daily at **11:00 AM IST** (`CRON_TZ=Asia/Kolkata 0 11 * * *`) |
 | **Format Style** | **Short & Crisp Micro-Brief** (under 150â€“200 words per day) |
 | **Weekly Rollup** | Every **Sunday**, compiles Monday to Sunday into a **Single Consolidated Master Brief** |
 | **Delivery Target** | `C:\Users\DEEP\Downloads\antigravity-daily-briefing.md` + In-session alert |
 
 ```mermaid
 flowchart TD
-    A["Daily 9:00 AM Trigger"] --> B{"Is it Sunday?"}
+    A["Daily 11:00 AM Trigger"] --> B{"Is it Sunday?"}
     B -- "Mon â€“ Sat" --> C["Deliver Concise Micro-Brief\n(Day's Theme: Updates, Speed, or Productivity)"]
     B -- "Sunday" --> D["Deliver Consolidated Weekly Brief\n(Mon-Sun Combined Rollup)"]
     C --> E["Save to Downloads/antigravity-daily-briefing.md"]
@@ -48,7 +48,7 @@ flowchart TD
 {
   "builtin": "schedule",
   "args": [
-    "CRON_TZ=Asia/Kolkata 0 9 * * *",
+    "CRON_TZ=Asia/Kolkata 0 11 * * *",
     "agentapi",
     "new-conversation",
     "--",
@@ -56,11 +56,10 @@ flowchart TD
   ],
   "restart_policy": "always",
   "display_name": "Antigravity Daily Productivity & Updates Coach",
-  "description": "Every day at 9:00 AM (Asia/Kolkata), delivers a short, punchy micro-brief on Antigravity updates, speed hacks, and productivity workflows, with a full weekly rollup on Sundays.",
+  "description": "Every day at 11:00 AM (Asia/Kolkata), delivers a short, punchy micro-brief on Antigravity updates, speed hacks, and productivity workflows, with a full weekly rollup on Sundays.",
   "agent_permissions": {
     "access_grants": [
-      "write_file(C:/Users/DEEP/Downloads/antigravity-daily-briefing.md)",
-      "search_web(*)"
+      "write_file(C:/Users/DEEP/Downloads/antigravity-daily-briefing.md)"
     ]
   }
 }
