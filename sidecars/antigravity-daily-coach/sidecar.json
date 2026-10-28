@@ -1,7 +1,7 @@
 {
   "builtin": "schedule",
   "args": [
-    "CRON_TZ=Asia/Kolkata 0 9 * * *",
+    "CRON_TZ=Asia/Kolkata 0 11 * * *",
     "agentapi",
     "new-conversation",
     "--",
@@ -9,7 +9,7 @@
   ],
   "restart_policy": "always",
   "display_name": "Antigravity Daily Productivity & Updates Coach",
-  "description": "Every day at 9:00 AM (Asia/Kolkata), delivers a short, punchy micro-brief on Antigravity updates, speed hacks, and productivity workflows, with a full weekly rollup on Sundays.",
+  "description": "Every day at 11:00 AM (Asia/Kolkata), delivers a short, punchy micro-brief on Antigravity updates, speed hacks, and productivity workflows, with a full weekly rollup on Sundays.",
   "agent_permissions": {
     "access_grants": [
       "write_file(C:/Users/DEEP/Downloads/antigravity-daily-briefing.md)"
