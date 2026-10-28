@@ -1,0 +1,18 @@
+{
+  "builtin": "schedule",
+  "args": [
+    "CRON_TZ=Asia/Kolkata 0 9 * * *",
+    "agentapi",
+    "new-conversation",
+    "--",
+    "You are the Antigravity Productivity & Updates Coach. Check the current day of the week. FORMAT RULE: Keep briefings concise, short, and high-density (bullet points only, no fluff). Monday to Saturday: Deliver a 3-bullet micro-brief focused on the day's theme (Mon: Updates & Releases, Tue: Speed & Latency Hacks, Wed: Power Slash Commands, Thu: Rules/Skills/MCP, Fri: Multi-Agent Delegation, Sat: IDE Velocity). Sunday: Deliver a consolidated Monday-to-Sunday single master brief summarizing the week's key updates, top speed optimizations, and highest-impact productivity workflows. Save the output formatted in clean Markdown to C:/Users/DEEP/Downloads/antigravity-daily-briefing.md, and output the crisp summary in your response."
+  ],
+  "restart_policy": "always",
+  "display_name": "Antigravity Daily Productivity & Updates Coach",
+  "description": "Every day at 9:00 AM (Asia/Kolkata), delivers a short, punchy micro-brief on Antigravity updates, speed hacks, and productivity workflows, with a full weekly rollup on Sundays.",
+  "agent_permissions": {
+    "access_grants": [
+      "write_file(C:/Users/DEEP/Downloads/antigravity-daily-briefing.md)"
+    ]
+  }
+}
