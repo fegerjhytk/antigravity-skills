@@ -17,7 +17,7 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 ├── mcp_config.json      # MCP server configurations (Blender, Canva, Instagram, Flow, etc.)
 ├── mcp-schemas/         # Tool JSON schemas and API definitions for MCP servers
 ├── plugins/             # Source code for custom and installed plugins
-├── sidecars/            # Custom sidecar panel definitions (e.g., Daily Creative Digest)
+├── sidecars/            # Custom sidecar panel definitions (e.g., Daily Creative Digest, Antigravity Daily Coach)
 └── config.json          # Antigravity plugin and system configurations
 ```
 
