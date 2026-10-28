@@ -6,6 +6,7 @@ Author: Deepanshu Kumar (<deepaanshukumar@gmail.com>)
 
 ## Included Skills
 
+- **`print-plate-downloader-placer`**: Prepress CTP plate proof lifecycle manager with incremental watermark sync for vandanacreationoffsetprnt@gmail.com, RIP timestamp renaming, CorelDraw/Illustrator matching, and tabbed File Explorer verification.
 - **`after-effects-puppet-animations`**: Prepare and animate Illustrator artwork in Adobe After Effects with flow choreography.
 - **`ask-codex`**: Bridge to OpenAI Codex in ChatGPT macOS desktop app for architecture and debugging consultations.
 - **`canva-illustrator-uploader`**: Automated optimization of Adobe Illustrator files with live typography sync directly to Canva.

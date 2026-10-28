@@ -1,0 +1,16 @@
+{
+  "production_drive": "E:\\Work",
+  "staging_dir": "C:\\Users\\DEEP\\Desktop\\Krishna_Graphics_PDFs",
+  "downloads_dir": "C:\\Users\\DEEP\\Downloads",
+  "default_placement_mode": "direct",
+  "subfolder_name": "Pharma Files",
+  "default_account": "vandanacreationoffsetprnt@gmail.com",
+  "sender_accounts": [
+    "krishnagraphic1982@gmail.com",
+    "aonectp2025@gmail.com"
+  ],
+  "sync_state_file": "account_sync_state.json",
+  "gmail_default_query": "has:attachment filename:pdf (from:krishnagraphic1982@gmail.com OR from:aonectp2025@gmail.com OR \"Krishna Graphics\" OR \"Vandana Creation\" OR \"Pharma\")",
+  "chrome_debugging_port": 9222,
+  "python_executable": "C:\\Users\\DEEP\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe"
+}

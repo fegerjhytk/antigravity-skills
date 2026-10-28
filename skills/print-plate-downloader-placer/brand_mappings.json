@@ -1,0 +1,149 @@
+{
+  "rules": [
+    {
+      "keywords": ["sunflyair", "grand air", "rigga"],
+      "target_relative_path": "Micra\\2026-27\\Air Sheetal Warranty Card & Celling fan",
+      "preferred_artwork": "Air Sheetal Warranty Card_2026.cdr"
+    },
+    {
+      "keywords": ["zunvolt"],
+      "target_relative_path": "Vidrat Intl PL\\Zunvolt_Iron Manual",
+      "preferred_artwork": "Zunvolt_Iron Manual_new Size.cdr"
+    },
+    {
+      "keywords": ["fine rod", "iron strips", "electric dry iron"],
+      "target_relative_path": "Vidrat Intl PL",
+      "preferred_artwork": "fine Rod warranty card.cdr"
+    },
+    {
+      "keywords": ["syntro", "oxen"],
+      "target_relative_path": "Dhruv Rao Gurugram-Ref Adityaji",
+      "preferred_artwork": "Warranty Card Syntro.cdr"
+    },
+    {
+      "keywords": ["aviance"],
+      "target_relative_path": "Techna\\2026-27\\Techna Brochure\\7 items Brochure-4 Pages\\600pcs-4items-8x8in",
+      "preferred_artwork": "AVIANCE Plaquette 200x200mm-Brochure--S Fold-4p-600pcs.ai"
+    },
+    {
+      "keywords": ["pink-pharma", "pink pharma"],
+      "target_relative_path": "Youth Hostels",
+      "preferred_artwork": "Youth Hostels Artwork.cdr"
+    },
+    {
+      "keywords": ["compact carton", "centrifix"],
+      "target_relative_path": "CENTRIFIX Rajeev Verma",
+      "preferred_artwork": "Compact Carton-OK Check Round & S Brown & Verma ji Carton Sticker.cdr"
+    },
+    {
+      "keywords": ["levana diary", "student_diary"],
+      "target_relative_path": "Levana Public School\\2026-27\\Student_Diary_2026-27",
+      "preferred_artwork": "Levana Diary Inner page_2026.cdr"
+    },
+    {
+      "keywords": ["final levana leaflet", "levana leaflet"],
+      "target_relative_path": "Levana Public School\\2025-26\\Final Levana Leaflet 2025",
+      "preferred_artwork": "Final Levana Leaflet 2025.cdr"
+    },
+    {
+      "keywords": ["anp", "common-anp"],
+      "target_relative_path": "Levana Public School\\2026-27",
+      "preferred_artwork": "Levana offect Pharma_Repet page.cdr"
+    },
+    {
+      "keywords": ["smokebrown"],
+      "target_relative_path": "Micra\\2025-26\\Sticker",
+      "preferred_artwork": "Smokebrown-choice-sparkle-venusdelux-Ivory-Sticker_Pharma_18x23[1].cdr"
+    },
+    {
+      "keywords": ["baltra", "feather dlx"],
+      "target_relative_path": "SAE Global_Zigma\\2025-26\\Baltra Warranty Manual 17 ver",
+      "preferred_artwork": "15x20 Feather Dlx_User Manual 149 -print 16.09.2025.cdr"
+    },
+    {
+      "keywords": ["sujata"],
+      "target_relative_path": "SAE Global_Zigma\\2025-26\\Sujta Manual SRH 18-45-54-63",
+      "preferred_artwork": "Sujata SRH 18 Manual Pharma Zigma.cdr"
+    },
+    {
+      "keywords": ["megamite", "turbonite", "hector-vellar", "ledure fan room heater"],
+      "target_relative_path": "SAE Global_Zigma\\2026-27\\Ledure Fan Room Heater",
+      "preferred_artwork": "500pcs Megamite Heater 800W Warranty Card.cdr"
+    },
+    {
+      "keywords": ["helios"],
+      "target_relative_path": "SAE Global_Zigma\\2026-27\\Helios Plus Immersion Water Ledure",
+      "preferred_artwork": "Warranty Card - Helios Plus Immersion Water Heater.cdr"
+    },
+    {
+      "keywords": ["llusbcf02"],
+      "target_relative_path": "SAE Global_Zigma\\2026-27\\LLUSBCF02 Manual Design  (3)",
+      "preferred_artwork": "LLUSBCF02 Manual Design  (3).ai"
+    },
+    {
+      "keywords": ["main zigma broucher", "zigma broucher 4 fold"],
+      "target_relative_path": "SAE Global_Zigma\\2026-27\\Zigma Branding\\ZIGMA Broucher 4 Fold",
+      "preferred_artwork": "ZIGMA Broucher 4 Fold.cdr"
+    },
+    {
+      "keywords": ["trendz", "all pharma warrenty card"],
+      "target_relative_path": "SAE Global_Zigma\\Zigma\\2026-27\\TRENDZ Warrenty Card (Vijay)",
+      "preferred_artwork": "All Pharma Warrenty Card 2024.cdr"
+    },
+    {
+      "keywords": ["coolstar-zigma-misto", "coolstar"],
+      "target_relative_path": "SAE Global_Zigma\\Zigma\\2026-27",
+      "preferred_artwork": "Coolstar-Zigma-Misto Warranty Cards Pharma.cdr"
+    },
+    {
+      "keywords": ["exhaust fan common user manual"],
+      "target_relative_path": "SAE Global_Zigma\\2026-27\\Common All Manual.cdr\\Exhaust Fan Common User Manual",
+      "preferred_artwork": "Exhaust Fan_Common User Manual.cdr"
+    },
+    {
+      "keywords": ["common manual_room heater", "room heater"],
+      "target_relative_path": "SAE Global_Zigma\\2026-27\\Common All Manual.cdr\\Common manual _heater",
+      "preferred_artwork": "Common manual_Room Heater.cdr"
+    },
+    {
+      "keywords": ["pharma common all manual", "fan common manual"],
+      "target_relative_path": "SAE Global_Zigma\\2026-27\\Common All Manual.cdr\\Fan Common manual",
+      "preferred_artwork": "Pharma Common All Manual 20x30 dt 23.10.2026.cdr"
+    },
+    {
+      "keywords": ["krone"],
+      "target_relative_path": "KRONE_sefa\\2025-26",
+      "preferred_artwork": "Krone Bag_2025 15.09.2025.cdr"
+    },
+    {
+      "keywords": ["sefa"],
+      "target_relative_path": "Sefa_KRONE\\2025-26\\Sefa Wall & Table Calendar_Folder",
+      "preferred_artwork": "SEFA Table Calender 2.cdr"
+    },
+    {
+      "keywords": ["seitz"],
+      "target_relative_path": "Seitz Cleansol India Pvt. Ltd",
+      "preferred_artwork": "SEITZ ID Card_ 4Pcs.cdr"
+    },
+    {
+      "keywords": ["skytion"],
+      "target_relative_path": "Skytion Enterprises",
+      "preferred_artwork": "CPN2P50P01- Skytion 20.03.2026.cdr"
+    },
+    {
+      "keywords": ["anytime fitness"],
+      "target_relative_path": "ANYTIME FITNESS",
+      "preferred_artwork": "NEW ANYTIME FITNESS Pharma pads 16.12.2025.cdr"
+    },
+    {
+      "keywords": ["pocket folder", "offect leaflet"],
+      "target_relative_path": "other work\\Pocket Folder & Leaflet",
+      "preferred_artwork": "Pocket Folder & Leaflet_Print file.cdr"
+    },
+    {
+      "keywords": ["purshotam", "curve finnal brochure"],
+      "target_relative_path": "other work\\Purshotam Brochure",
+      "preferred_artwork": "Curve FINNAL BROCHURE_2025_Print.cdr"
+    }
+  ]
+}

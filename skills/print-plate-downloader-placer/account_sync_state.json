@@ -1,0 +1,31 @@
+{
+  "accounts": {
+    "vandanacreationoffsetprnt@gmail.com": {
+      "last_download_date": "2026-10-28",
+      "last_completed_timestamp": "2026-10-28 22:43:44",
+      "downloaded_files_count": 81,
+      "last_run_status": "completed",
+      "history": [
+        {
+          "run_timestamp": "2026-10-25 12:26:00",
+          "completed_date": "2026-10-25",
+          "files_count": 78,
+          "status": "completed",
+          "note": "Initial baseline batch up to 2026-10-25 successfully placed in E:\\Work"
+        },
+        {
+          "run_timestamp": "2026-10-28 22:43:44",
+          "completed_date": "2026-10-28",
+          "files_count": 3,
+          "status": "completed",
+          "note": "Successfully organized 3 proofs into production beside source artwork."
+        }
+      ],
+      "downloaded_hashes": [
+        "793c0610e7b2efaa51ebdb473f31ca7fb3c3ed372eb46d187e56ba4556cf76fd",
+        "929a02d3db262f11b3a52675979ee29077e45d1fcd2c015bf42625dbaab58cfe",
+        "f1f52fa75ef6c6752e0b21a69091ebec5aa72ac925bb33454e31d56fc769cae6"
+      ]
+    }
+  }
+}
