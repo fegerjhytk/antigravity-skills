@@ -5,9 +5,10 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const homeDir = process.env.USERPROFILE || process.env.HOME || "C:/Users/DEEP";
 const contactsPath = path.join(__dirname, "contacts.json");
-const sendScriptPath = "/Users/deep/.gemini/config/plugins/whatsapp/send.js";
-const messagesStorePath = "/Users/deep/.gemini/config/plugins/whatsapp/data/messages.json";
+const sendScriptPath = path.join(homeDir, ".gemini/config/plugins/whatsapp/send.js");
+const messagesStorePath = path.join(homeDir, ".gemini/config/plugins/whatsapp/data/messages.json");
 const DESIGN_DROP_JID = "120363285849553764@g.us";
 
 // Design Drop Coordinators shorthand mapping:

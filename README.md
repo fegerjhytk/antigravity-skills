@@ -34,7 +34,8 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 - **`compact-vcard-generator`**: Headless ExtendScript generation of 85x55mm 2-sided visiting cards in Illustrator.
 - **`design-starting-point`**: Design system starter workflows and baseline assets.
 - **`illustrator-editor`**: Direct manipulation, layer management, and live editing of Adobe Illustrator artboards.
-- **`illustrator-export-whatsapp`**: Native menubar and script exporter for sending Illustrator artboards to WhatsApp contacts.
+- **`vector-first-aid-illustrator`**: Automated cleanup and repair of vector artwork in Adobe Illustrator (removes stray points, redundant clipping masks, unneeded paths).
+- **`whatsapp`**: Unified WhatsApp master skill for zero-friction messaging, media dispatch (defaulting to Vandana Kesan `9958544123`), 300 PPI Illustrator artboard export & dual delivery, and Design Drop file ingestion.
 - **`illustrator-journal-starter`**: Automated setup of editorial journals and multi-page layouts in Adobe Illustrator with auto-sizing and hyphenation.
 - **`improver`**: Layout and graphic refinement workflows for Illustrator artwork.
 - **`instagram-publisher`**: Multi-account Instagram publisher with ratio enforcement and native caption paste injection.

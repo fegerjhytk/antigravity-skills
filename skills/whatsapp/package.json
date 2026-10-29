@@ -1,0 +1,15 @@
+{
+  "name": "designdrop-downloader",
+  "version": "1.0.0",
+  "description": "Automated file downloader, company categorizer, and deduplicator for WhatsApp Design Drop",
+  "type": "module",
+  "main": "scripts/run_designdrop_download.js",
+  "scripts": {
+    "start": "node scripts/run_designdrop_download.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "pdf-parse": "^1.1.4",
+    "pino": "^10.4.0"
+  }
+}
