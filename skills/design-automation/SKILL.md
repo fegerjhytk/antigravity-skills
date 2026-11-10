@@ -151,6 +151,40 @@ Prepares standard project directory architecture on Desktop:
 
 ---
 
+### Stage 11: The 1,000 Viral Hooks & Eye-Catching Visual Retention Engine
+*Psychological Pattern Interrupts & High-Retention Cinematics for AI Video & Ads*
+* 📚 **Source**: `1,000 Viral Hooks Master Archive` (Educational, Storytelling, Myth-Busting, Comparison, Authority, Day-in-the-Life, Curiosity Traps).
+
+#### 1. The 7 Core Viral Hook Formulas
+1. **The Asymmetric Value Compression**:
+   > *"It took me 10 years to learn this, but I’ll teach it to you in less than 60 seconds."*
+   > *Visual*: Rapid countdown clock overlay + high-tempo whip-pan into the master action.
+2. **The Stark Polar Comparison**:
+   > *"This is what [Subject] looks like when you do [Action] vs. when you don't."*
+   > *Visual*: Split-screen or snap-morph comparing dull, stagnant before-state to vibrant, cinematic after-state.
+3. **The Loss Aversion / Reverse Psychology Trap**:
+   > *"If you want to end up [Pain Point], skip this video."* / *"Do NOT do [Action] if you are [Target Audience]."*
+   > *Visual*: Aggressive optical crash-zoom on subject's warning gesture + low sub-bass impact.
+4. **The Insider Cheat Code / Unfair Advantage**:
+   > *"I think I just found the biggest [Industry/Niche] cheat code."*
+   > *Visual*: Macro Dutch-tilt revealing a secret glowing mechanism or unexpected asset.
+5. **The Proof of Work / Micro-Demonstration**:
+   > *"This represents your [Metric/Subject] before, during, and after [Method]."*
+   > *Visual*: 3-stage temporal progression across 0-3s, 3-6s, and 6-9s with fluid particle transitions.
+6. **The Unapologetic High-Status Authority**:
+   > *"Not to flex, but I'm pretty f*cking good at [Skill]. Here are the only 3 rules you need."*
+   > *Visual*: Heroic low-angle pedestal push-in with sharp directional rim lighting.
+7. **The Infinite Narrative Loop**:
+   > Final line scripts syntactically into opening hook (e.g. End: *"...which is why everyone asks..."* ➔ Start: *"Can you tell us how to [Result] in 60 seconds?"*).
+
+#### 2. Visual Kinematics for 85%+ Viewer Retention
+- **First-Frame Eye-Snag (0.0s – 0.8s)**: Never open on a static pose, empty background, or generic greeting. Open at the apex of motion, liquid splash, gear engagement, or dramatic lighting flare.
+- **2-Second Visual Reset**: Trigger a camera shift, angle cut, or scale punch (`100% -> 120% snap-zoom`) every 2.0 to 2.5 seconds to reset viewer cognitive attention.
+- **Center-Screen Kinetic Captions**: 2–3 words per flash, bold high-contrast grotesque typography (`Montserrat Black` or `Integral CF`), with yellow/cyan active word highlight and subtle sound design sync (pop/ding).
+- **Audio Foley Layering**: Every visual cut must pair with a crisp transient (riser buildup, heavy bass drop, hydraulic clunk, or atmospheric whoosh).
+
+---
+
 ## CLI Usage
 
 ### Run Full Pipeline
