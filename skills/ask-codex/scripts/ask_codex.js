@@ -26,7 +26,7 @@ if (!fs.existsSync(HISTORY_DIR)) {
   fs.mkdirSync(HISTORY_DIR, { recursive: true });
 }
 
-const CODEX_SESSION_INDEX = path.join(process.env.HOME || '/Users/deep', '.codex', 'session_index.jsonl');
+const CODEX_SESSION_INDEX = path.join(process.env.HOME || '/Users/admin', '.codex', 'session_index.jsonl');
 
 // Sync recent external threads from Codex Desktop app (~/.codex/session_index.jsonl)
 function syncCodexSessions(registry) {

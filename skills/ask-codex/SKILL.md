@@ -57,7 +57,7 @@ flowchart TD
 Execute the runner via `run_command`:
 
 ```bash
-node /Users/deep/.gemini/config/skills/ask-codex/scripts/ask_codex.js \
+node /Users/admin/.gemini/config/skills/ask-codex/scripts/ask_codex.js \
   --product "<product-or-project-name>" \
   --prompt "<your question or problem description>" \
   [--error "<runtime error or exception trace>"] \
@@ -86,7 +86,7 @@ node /Users/deep/.gemini/config/skills/ask-codex/scripts/ask_codex.js \
 To view all products, their active chat titles, turn counts, and consultation history:
 
 ```bash
-node /Users/deep/.gemini/config/skills/ask-codex/scripts/ask_codex.js --list-chats
+node /Users/admin/.gemini/config/skills/ask-codex/scripts/ask_codex.js --list-chats
 ```
 
 ---
@@ -103,7 +103,7 @@ The runner outputs JSON to `stdout`:
   "is_new_chat": false,
   "turn_count": 3,
   "response": "<Codex's generated response in markdown format>",
-  "history_file": "/Users/deep/.gemini/config/skills/ask-codex/history/codex_YYYY-MM-DDTHH-mm-ss.md",
+  "history_file": "/Users/admin/.gemini/config/skills/ask-codex/history/codex_YYYY-MM-DDTHH-mm-ss.md",
   "elapsed_seconds": 12.3
 }
 ```

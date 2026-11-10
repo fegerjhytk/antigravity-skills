@@ -6,7 +6,7 @@ import fs from 'node:fs';
 // Check for direct Canva Connect API token or local token
 let token = process.env.CANVA_ACCESS_TOKEN;
 if (!token) {
-  const tokenFile = '/Users/deep/.mcp-auth/accounts/personal/mcp-remote-v1/67a2071180bfcf76a3985779a9a38813_tokens.json';
+  const tokenFile = '/Users/admin/.mcp-auth/accounts/personal/mcp-remote-v1/67a2071180bfcf76a3985779a9a38813_tokens.json';
   if (fs.existsSync(tokenFile)) {
     token = JSON.parse(fs.readFileSync(tokenFile, 'utf8')).access_token;
   }
@@ -83,7 +83,7 @@ export async function importCanvaFile({ filePath, token, title, onJob = () => {}
   return waitForImport(token, job.id, { initialJob: job });
 }
 
-const filePath = process.argv[2] || '/Users/deep/Desktop/Ig stories - Singapore roadshow_v7_CanvaReady.ai';
+const filePath = process.argv[2] || '/Users/admin/Desktop/Ig stories - Singapore roadshow_v7_CanvaReady.ai';
 console.log(`Testing Canva /imports implementation with: ${filePath}`);
 
 try {

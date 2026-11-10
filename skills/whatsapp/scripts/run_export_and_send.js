@@ -289,7 +289,7 @@ function ensureDaemonReadySync() {
 
   // Spawn standalone daemon in background if port 19876 is inactive
   try {
-    const serverScript = "/Users/deep/.gemini/config/plugins/whatsapp/server.js";
+    const serverScript = "/Users/admin/.gemini/config/plugins/whatsapp/server.js";
     const bg = spawn("node", [serverScript, "--daemon"], {
       detached: true,
       stdio: "ignore",
@@ -328,7 +328,7 @@ function runSendWithRetry(sendArgs, label) {
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
       const rawOut = execFileSync("node", sendArgs, {
-        cwd: "/Users/deep/.gemini/config/plugins/whatsapp",
+        cwd: "/Users/admin/.gemini/config/plugins/whatsapp",
         encoding: "utf-8",
         timeout: 120000
       });

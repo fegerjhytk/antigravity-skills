@@ -109,7 +109,7 @@ cat << 'EOF' > /tmp/edits.json
   {
     "type": "replace_image",
     "target": "Slide_01_Photo",
-    "newPath": "/Users/deep/Downloads/new_photo.jpg"
+    "newPath": "/Users/admin/Downloads/new_photo.jpg"
   }
 ]
 EOF

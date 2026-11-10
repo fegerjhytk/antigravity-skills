@@ -83,7 +83,7 @@ When this skill is triggered:
 3. Synthesize or use the `.jsx` runner script ([generate_compact_vcard.jsx](./scripts/generate_compact_vcard.jsx)) containing the embedded parameters below.
 4. Execute via the macOS terminal using:
    ```bash
-   osascript -e 'tell application "Adobe Illustrator" to do javascript (POSIX file "/Users/deep/.gemini/config/skills/compact-vcard-generator/scripts/generate_compact_vcard.jsx")'
+   osascript -e 'tell application "Adobe Illustrator" to do javascript (POSIX file "/Users/admin/.gemini/config/skills/compact-vcard-generator/scripts/generate_compact_vcard.jsx")'
    ```
 5. Save the unflattened document directly to:
    `~/Desktop/Compact_VCard_[NAME].ai`

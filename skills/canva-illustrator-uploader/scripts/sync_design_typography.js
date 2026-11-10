@@ -3,7 +3,7 @@ const fs = require('fs');
 
 async function sync() {
   const designId = 'DAHX6XpgF8w';
-  const manifest = JSON.parse(fs.readFileSync('/Users/deep/Desktop/Ig stories - Singapore roadshow_v7_typography_manifest.json', 'utf8'));
+  const manifest = JSON.parse(fs.readFileSync('/Users/admin/Desktop/Ig stories - Singapore roadshow_v7_typography_manifest.json', 'utf8'));
   console.log(`Loaded manifest with ${manifest.length} text elements.`);
 
   // 1. Start editing transaction

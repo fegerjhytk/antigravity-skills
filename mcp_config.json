@@ -11,36 +11,70 @@
     "canva": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/canva/server.js"
+        "/Users/admin/.gemini/config/plugins/canva/server.js"
       ]
     },
     "flux-image-gen": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/flux-image-gen/server.js"
+        "/Users/admin/.gemini/config/plugins/flux-image-gen/server.js"
       ]
     },
     "blender-mcp": {
-      "command": "/Users/deep/.gemini/antigravity/bin/node",
+      "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/blender-mcp/server.js"
+        "/Users/admin/.gemini/config/plugins/blender-mcp/server.js"
       ]
     },
     "instagram": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/instagram/server.js"
+        "/Users/admin/.gemini/config/plugins/instagram/server.js"
       ]
     },
     "google-flow": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/google-flow/dist/index.js"
+        "/Users/admin/.gemini/config/plugins/google-flow/dist/index.js"
       ],
       "env": {
         "GOOGLE_FLOW_CDP_URL": "http://127.0.0.1:9222",
-        "GOOGLE_FLOW_DOWNLOAD_DIR": "/Users/deep/Downloads"
+        "GOOGLE_FLOW_DOWNLOAD_DIR": "/Users/admin/Downloads",
+        "GOOGLE_FLOW_HEADLESS": "true"
       }
+    },
+    "whatsapp": {
+      "command": "node",
+      "args": [
+        "/Users/admin/.gemini/config/plugins/whatsapp/server.js"
+      ]
+    },
+    "magnific": {
+      "command": "node",
+      "args": [
+        "/Users/admin/.gemini/config/plugins/magnific/server.js"
+      ],
+      "env": {
+        "MAGNIFIC_API_KEY": "MSe71acb729bb54998838a1132965a23d2",
+        "MAGNIFIC_DOWNLOAD_DIR": "/Users/admin/Downloads"
+      }
+    },
+    "rea": {
+      "command": "/Users/admin/.gemini/antigravity/bin/rea",
+      "args": [
+        "mcp"
+      ]
+    },
+    "vercel": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@vercel/mcp-server"
+      ],
+      "env": {
+        "VERCEL_TOKEN": "${VERCEL_TOKEN}"
+      },
+      "disabled": false
     }
   }
 }

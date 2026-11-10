@@ -89,7 +89,7 @@ async function uploadDirectlyViaCanvaMCP(filePath) {
   };
 }
 
-const targetPath = process.argv[2] || '/Users/deep/Desktop/Ig stories - Singapore roadshow_v7_CanvaReady.ai';
+const targetPath = process.argv[2] || '/Users/admin/Desktop/Ig stories - Singapore roadshow_v7_CanvaReady.ai';
 
 uploadDirectlyViaCanvaMCP(targetPath)
   .then(res => {

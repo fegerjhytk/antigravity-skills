@@ -57,7 +57,7 @@ Whenever this skill is triggered without full parameters, **YOU MUST INTERACTIVE
 Once all parameters are confirmed, execute the unified publisher script:
 
 ```bash
-node /Users/deep/.gemini/config/skills/instagram-publisher/scripts/publisher.mjs \
+node /Users/admin/.gemini/config/skills/instagram-publisher/scripts/publisher.mjs \
   --account "<deepanshu|vandana>" \
   --mode "<now|schedule>" \
   --video "/path/to/video.mp4" \
@@ -67,7 +67,7 @@ node /Users/deep/.gemini/config/skills/instagram-publisher/scripts/publisher.mjs
 
 For scheduled publishing (e.g. Deepanshu):
 ```bash
-node /Users/deep/.gemini/config/skills/instagram-publisher/scripts/publisher.mjs \
+node /Users/admin/.gemini/config/skills/instagram-publisher/scripts/publisher.mjs \
   --account "deepanshu" \
   --mode "schedule" \
   --video "/path/to/video.mp4" \

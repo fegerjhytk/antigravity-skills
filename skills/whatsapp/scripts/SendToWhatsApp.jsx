@@ -62,7 +62,7 @@
 
         // Trigger background dispatch script via AppleScript
         var appleScriptCode = 
-            'do shell script "/Users/deep/.gemini/config/skills/illustrator-export-whatsapp/bin/dispatch.sh ' + 
+            'do shell script "/Users/admin/.gemini/config/skills/illustrator-export-whatsapp/bin/dispatch.sh ' + 
             targetTo + ' ' + targetAb + ' > /dev/null 2>&1 &"';
         
         app.doScript(appleScriptCode, ScriptLanguage.APPLESCRIPT);

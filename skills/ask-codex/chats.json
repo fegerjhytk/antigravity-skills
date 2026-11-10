@@ -22,13 +22,13 @@
       "lastAsked": "2026-10-17T01:25:48.832Z",
       "turnCount": 2,
       "historyFiles": [
-        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-16T19-55-19-558Z.md",
-        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-16T19-55-48-832Z.md"
+        "/Users/admin/.gemini/config/skills/ask-codex/history/codex_2026-10-16T19-55-19-558Z.md",
+        "/Users/admin/.gemini/config/skills/ask-codex/history/codex_2026-10-16T19-55-48-832Z.md"
       ],
       "associatedFiles": [
-        "/Users/deep/.gemini/config/skills/illustrator-export-whatsapp/bin/IllustratorMenuBar.swift",
-        "/Users/deep/.gemini/config/skills/illustrator-export-whatsapp/bin/dispatch.sh",
-        "/Users/deep/.gemini/config/skills/illustrator-export-whatsapp/SKILL.md"
+        "/Users/admin/.gemini/config/skills/illustrator-export-whatsapp/bin/IllustratorMenuBar.swift",
+        "/Users/admin/.gemini/config/skills/illustrator-export-whatsapp/bin/dispatch.sh",
+        "/Users/admin/.gemini/config/skills/illustrator-export-whatsapp/SKILL.md"
       ]
     },
     "after-effects-puppet-animations": {
@@ -59,11 +59,11 @@
       "lastAsked": "2026-10-16T19:39:53.178Z",
       "turnCount": 4,
       "historyFiles": [
-        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-16T18-22-04-442Z.md"
+        "/Users/admin/.gemini/config/skills/ask-codex/history/codex_2026-10-16T18-22-04-442Z.md"
       ],
       "associatedFiles": [
-        "/Users/deep/.gemini/config/skills/after-effects-puppet-animations/scripts/apply_puppet_animation.jsx",
-        "/Users/deep/.gemini/config/skills/pub-perk-animation/SKILL.md"
+        "/Users/admin/.gemini/config/skills/after-effects-puppet-animations/scripts/apply_puppet_animation.jsx",
+        "/Users/admin/.gemini/config/skills/pub-perk-animation/SKILL.md"
       ]
     },
     "canva-illustrator-uploader": {
@@ -87,8 +87,8 @@
       "turnCount": 1,
       "historyFiles": [],
       "associatedFiles": [
-        "/Users/deep/.gemini/config/skills/canva-illustrator-uploader/SKILL.md",
-        "/Users/deep/Documents/ChatGPT/Deep/output/canva-import.mjs"
+        "/Users/admin/.gemini/config/skills/canva-illustrator-uploader/SKILL.md",
+        "/Users/admin/Documents/ChatGPT/Deep/output/canva-import.mjs"
       ]
     },
     "illustrator-artboard-improver": {
@@ -116,7 +116,7 @@
       "turnCount": 3,
       "historyFiles": [],
       "associatedFiles": [
-        "/Users/deep/.gemini/config/skills/improver/SKILL.md"
+        "/Users/admin/.gemini/config/skills/improver/SKILL.md"
       ]
     },
     "silver-okh-brand-design": {
@@ -170,8 +170,8 @@
       "turnCount": 4,
       "historyFiles": [],
       "associatedFiles": [
-        "/Users/deep/Documents/ChatGPT/Deep/dubai-photo-blue-gold-4k.png",
-        "/Users/deep/Documents/ChatGPT/Deep/dubai-realistic-blue-gold-4k.png"
+        "/Users/admin/Documents/ChatGPT/Deep/dubai-photo-blue-gold-4k.png",
+        "/Users/admin/Documents/ChatGPT/Deep/dubai-realistic-blue-gold-4k.png"
       ]
     },
     "translation-thankyou-slides": {
@@ -310,11 +310,11 @@
       "lastAsked": "2026-10-20T08:43:42.920Z",
       "turnCount": 1,
       "historyFiles": [
-        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-20T08-43-42-861Z.md"
+        "/Users/admin/.gemini/config/skills/ask-codex/history/codex_2026-10-20T08-43-42-861Z.md"
       ],
       "associatedFiles": [
-        "/Users/deep/.gemini/antigravity/scratch/ai-enhancer-studio/.planning/ROADMAP.md",
-        "/Users/deep/.gemini/antigravity/scratch/ai-enhancer-studio/.planning/phases/01-local-inference-engine-weight-loaders/01-02-PLAN.md"
+        "/Users/admin/.gemini/antigravity/scratch/ai-enhancer-studio/.planning/ROADMAP.md",
+        "/Users/admin/.gemini/antigravity/scratch/ai-enhancer-studio/.planning/phases/01-local-inference-engine-weight-loaders/01-02-PLAN.md"
       ]
     },
     "review-ai-enhancer-studio-plan": {
@@ -439,11 +439,145 @@
       "lastAsked": "2026-10-21T17:24:34.590Z",
       "turnCount": 1,
       "historyFiles": [
-        "/Users/deep/.gemini/config/skills/ask-codex/history/codex_2026-10-21T17-24-34-528Z.md"
+        "/Users/admin/.gemini/config/skills/ask-codex/history/codex_2026-10-21T17-24-34-528Z.md"
       ],
       "associatedFiles": [
-        "/Users/deep/.gemini/config/skills/illustrator-journal-starter/scripts/run_journal_setup.js"
+        "/Users/admin/.gemini/config/skills/illustrator-journal-starter/scripts/run_journal_setup.js"
       ]
+    },
+    "install-animation-composer-and-antigravi": {
+      "product": "install-animation-composer-and-antigravi",
+      "sessionId": "01a1a68c-94e1-70d3-8f0a-88aea4055288",
+      "chatTitle": "Install Animation Composer and Antigravity",
+      "summary": "Discovered Codex session: \"Install Animation Composer and Antigravity\"",
+      "keywords": [
+        "install",
+        "animation",
+        "composer",
+        "and",
+        "antigravity"
+      ],
+      "firstAsked": "2026-11-04T12:33:21.142582Z",
+      "lastAsked": "2026-11-04T12:33:21.142582Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "remove-text-and-logo": {
+      "product": "remove-text-and-logo",
+      "sessionId": "01a1aa51-3bcf-7e81-b447-40658906050e",
+      "chatTitle": "Remove text and logo",
+      "summary": "Discovered Codex session: \"Remove text and logo\"",
+      "keywords": [
+        "remove",
+        "text",
+        "and",
+        "logo"
+      ],
+      "firstAsked": "2026-11-05T06:07:34.369772Z",
+      "lastAsked": "2026-11-05T06:07:34.369772Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "generate-slide-wise-images": {
+      "product": "generate-slide-wise-images",
+      "sessionId": "01a1aa92-0d4c-7231-ba6a-8e21d5320161",
+      "chatTitle": "Generate slide-wise images",
+      "summary": "Discovered Codex session: \"Generate slide-wise images\"",
+      "keywords": [
+        "generate",
+        "slide-wise",
+        "images"
+      ],
+      "firstAsked": "2026-11-05T07:18:29.556916Z",
+      "lastAsked": "2026-11-05T07:18:29.556916Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "make-image-background-transparent": {
+      "product": "make-image-background-transparent",
+      "sessionId": "01a1ab9d-47ce-70f2-b240-e2c9150d608a",
+      "chatTitle": "Make image background transparent",
+      "summary": "Discovered Codex session: \"Make image background transparent\"",
+      "keywords": [
+        "make",
+        "image",
+        "background",
+        "transparent"
+      ],
+      "firstAsked": "2026-11-05T12:09:56.348742Z",
+      "lastAsked": "2026-11-05T12:09:56.348742Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "count-custom-made-skills": {
+      "product": "count-custom-made-skills",
+      "sessionId": "01a1b1b0-6ae7-75b2-8e59-57f18f92d924",
+      "chatTitle": "Count custom-made skills",
+      "summary": "Discovered Codex session: \"Count custom-made skills\"",
+      "keywords": [
+        "count",
+        "custom-made",
+        "skills"
+      ],
+      "firstAsked": "2026-11-06T16:28:18.228917Z",
+      "lastAsked": "2026-11-06T16:28:18.228917Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "improve-ai-design-workflow": {
+      "product": "improve-ai-design-workflow",
+      "sessionId": "01a1b1d3-0e14-76b0-a49b-545906fe4853",
+      "chatTitle": "Improve AI design workflow",
+      "summary": "Discovered Codex session: \"Improve AI design workflow\"",
+      "keywords": [
+        "improve",
+        "design",
+        "workflow"
+      ],
+      "firstAsked": "2026-11-06T17:06:07.152619Z",
+      "lastAsked": "2026-11-06T17:06:07.152619Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "explain-impactful-design-principles": {
+      "product": "explain-impactful-design-principles",
+      "sessionId": "01a1b4dc-ab9d-7491-bedd-b9b1e1492bab",
+      "chatTitle": "Explain impactful design principles",
+      "summary": "Discovered Codex session: \"Explain impactful design principles\"",
+      "keywords": [
+        "explain",
+        "impactful",
+        "design",
+        "principles"
+      ],
+      "firstAsked": "2026-11-07T07:15:29.38691Z",
+      "lastAsked": "2026-11-07T07:15:29.38691Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "elevate-deepanshu-portfolio-design": {
+      "product": "elevate-deepanshu-portfolio-design",
+      "sessionId": "01a1b560-b3fb-72f3-b4d2-7aa908c77d0f",
+      "chatTitle": "Elevate Deepanshu portfolio design",
+      "summary": "Discovered Codex session: \"Elevate Deepanshu portfolio design\"",
+      "keywords": [
+        "elevate",
+        "deepanshu",
+        "portfolio",
+        "design"
+      ],
+      "firstAsked": "2026-11-07T09:39:42.557886Z",
+      "lastAsked": "2026-11-07T09:39:42.557886Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
     }
   }
 }
