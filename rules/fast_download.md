@@ -7,4 +7,4 @@ When the user provides a URL and requests to download it (or any media/image/ico
    dl "<URL>"
    ```
 3. **Immediate Clickable Link**: Always respond with the clickable link to the saved file in `~/Downloads`:
-   `[filename](file:///Users/deep/Downloads/filename.ext)`
+   `[filename](file:///Users/admin/Downloads/filename.ext)`

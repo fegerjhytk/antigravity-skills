@@ -14,7 +14,13 @@
 *.pem
 *.key
 *.cert
+**/auth.json
 **/plugins/whatsapp/data/
+**/last_placed_state.json
+
+# Caches & large temp downloads
+**/cache/
+*.gif.cache
 
 # Antigravity project workspaces
 projects/

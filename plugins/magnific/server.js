@@ -14,7 +14,7 @@ import { execFileSync } from "node:child_process";
 
 const API_KEY = process.env.MAGNIFIC_API_KEY || "MSe71acb729bb54998838a1132965a23d2";
 const BASE_URL = "https://api.magnific.com";
-const DOWNLOADS_DIR = process.env.MAGNIFIC_DOWNLOAD_DIR || "/Users/deep/Downloads";
+const DOWNLOADS_DIR = process.env.MAGNIFIC_DOWNLOAD_DIR || "/Users/admin/Downloads";
 
 function log(msg) {
   process.stderr.write(`[magnific-mcp] ${msg}\n`);

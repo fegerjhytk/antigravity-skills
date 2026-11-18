@@ -3,7 +3,7 @@
     "canva": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/canva/server.js"
+        "/Users/admin/.gemini/config/plugins/canva/server.js"
       ]
     }
   }

@@ -4,7 +4,7 @@ import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
 const { IgApiClient } = require("instagram-private-api");
 
-const AUTH_DIR = "/Users/deep/.gemini/config/plugins/instagram/auth_info";
+const AUTH_DIR = "/Users/admin/.gemini/config/plugins/instagram/auth_info";
 
 async function loadSession(ig, sessionPath) {
   const data = JSON.parse(fs.readFileSync(sessionPath, "utf8"));

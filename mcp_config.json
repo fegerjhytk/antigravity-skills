@@ -14,12 +14,6 @@
         "/Users/admin/.gemini/config/plugins/canva/server.js"
       ]
     },
-    "flux-image-gen": {
-      "command": "node",
-      "args": [
-        "/Users/admin/.gemini/config/plugins/flux-image-gen/server.js"
-      ]
-    },
     "blender-mcp": {
       "command": "node",
       "args": [
@@ -75,6 +69,16 @@
         "VERCEL_TOKEN": "${VERCEL_TOKEN}"
       },
       "disabled": false
+    },
+    "brand-engine": {
+      "command": "node",
+      "args": [
+        "/Users/admin/.gemini/config/plugins/brand-engine-mcp/server.js"
+      ],
+      "env": {
+        "OUTPUT_DIR": "/Users/admin/Desktop",
+        "DOWNLOADS_DIR": "/Users/admin/Downloads"
+      }
     }
   }
 }

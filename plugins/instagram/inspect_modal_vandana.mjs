@@ -4,7 +4,7 @@ import { runInChromeTab, activateChrome, sleep } from "./schedule_runner.mjs";
 
 async function inspectModal() {
   console.log("=== INSPECTING UPLOAD MODAL FOR VANDANA CREATION ===");
-  const videoPath = "/Users/deep/Desktop/Brut_Iron_Product_Video_NoBranding.mp4";
+  const videoPath = "/Users/admin/Desktop/Brut_Iron_Product_Video_NoBranding.mp4";
 
   // 1. Go to Instagram Home
   runInChromeTab("location.href = 'https://www.instagram.com/';");

@@ -3,7 +3,7 @@
     "whatsapp": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/whatsapp/server.js"
+        "/Users/admin/.gemini/config/plugins/whatsapp/server.js"
       ]
     }
   }

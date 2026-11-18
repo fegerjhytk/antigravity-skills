@@ -96,5 +96,5 @@ Use this skill when the user asks to create, generate, animate, or download imag
    - For dramatic focus on a character or object, use `cameraMotion: "zoom_in"`.
    - For stable documentary shots, use `cameraMotion: "static"`.
 4. **Downloading & Presentation**:
-   - Once generation completes, call `flow_download_media` with the media URL to save it to `/Users/deep/Downloads`.
-   - Return the clickable Markdown link to the user (e.g. `[flow_video_123.mp4](file:///Users/deep/Downloads/flow_video_123.mp4)`).
+   - Once generation completes, call `flow_download_media` with the media URL to save it to `/Users/admin/Downloads`.
+   - Return the clickable Markdown link to the user (e.g. `[flow_video_123.mp4](file:///Users/admin/Downloads/flow_video_123.mp4)`).

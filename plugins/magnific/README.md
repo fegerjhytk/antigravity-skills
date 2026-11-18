@@ -31,4 +31,4 @@ This plugin provides a comprehensive integration with [Magnific AI](https://docs
 Your credentials are pre-configured in `mcp_config.json`:
 - `MAGNIFIC_API_KEY`: Configured
 - `MAGNIFIC_WEBHOOK_SECRET`: Configured
-- `MAGNIFIC_DOWNLOAD_DIR`: `/Users/deep/Downloads`
+- `MAGNIFIC_DOWNLOAD_DIR`: `/Users/admin/Downloads`

@@ -3,7 +3,7 @@
     "instagram": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/config/plugins/instagram/server.js"
+        "/Users/admin/.gemini/config/plugins/instagram/server.js"
       ]
     }
   }

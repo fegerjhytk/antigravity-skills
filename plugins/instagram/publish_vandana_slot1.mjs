@@ -4,7 +4,7 @@ import { runInChromeTab, activateChrome, hardwareClick, sleep } from "./schedule
 
 async function publishVandanaSlot1() {
   console.log("=== PUBLISHING SLOT 1 (BRUT IRON) FOR VANDANA CREATION ===");
-  const videoPath = "/Users/deep/Desktop/Brut_Iron_Product_Video_NoBranding.mp4";
+  const videoPath = "/Users/admin/Desktop/Brut_Iron_Product_Video_NoBranding.mp4";
   const caption = `Precision meets effortless glide. ✨ Built for crisp, wrinkle-free perfection with every press — featuring a heavy-weight non-stick soleplate, ergonomic grip, and rapid thermal control.\n\nCrafted with clean motion graphics & modern product aesthetics. 🎬⚡\n\n#ProductShowcase #MotionGraphics #AfterEffects #ProductVideo #IndustrialDesign #HomeAppliances #CommercialReel #VisualDesign #CreativeProduction #ModernLiving`;
 
   if (!fs.existsSync(videoPath)) {

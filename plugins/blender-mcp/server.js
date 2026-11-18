@@ -350,8 +350,8 @@ const TOOLS = [
         },
         save_directory: {
           type: "string",
-          description: "Directory to save screenshot (defaults to /Users/deep/Downloads).",
-          default: "/Users/deep/Downloads",
+          description: "Directory to save screenshot (defaults to /Users/admin/Downloads).",
+          default: "/Users/admin/Downloads",
         },
         width: {
           type: "integer",
@@ -479,9 +479,9 @@ async function handleToolCall(name, args) {
                   ? "Connected to open Blender session."
                   : liveError,
                 addon_locations: {
-                  downloads: "/Users/deep/Downloads/blender_mcp_addon.py",
+                  downloads: "/Users/admin/Downloads/blender_mcp_addon.py",
                   blender_addons:
-                    "/Users/deep/Library/Application Support/Blender/5.2/scripts/addons/blender_mcp_addon.py",
+                    "/Users/admin/Library/Application Support/Blender/5.2/scripts/addons/blender_mcp_addon.py",
                 },
               },
               null,

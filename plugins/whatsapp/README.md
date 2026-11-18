@@ -15,7 +15,7 @@ This MCP server connects your personal WhatsApp account with Antigravity using W
 ### Step 1: Install dependencies
 Open your terminal in this directory:
 ```bash
-cd /Users/deep/.gemini/antigravity/scratch/whatsapp-mcp
+cd /Users/admin/.gemini/antigravity/scratch/whatsapp-mcp
 npm install
 ```
 
@@ -42,7 +42,7 @@ This server is registered in your Antigravity global MCP configuration (`~/.gemi
     "whatsapp": {
       "command": "node",
       "args": [
-        "/Users/deep/.gemini/antigravity/scratch/whatsapp-mcp/server.js"
+        "/Users/admin/.gemini/antigravity/scratch/whatsapp-mcp/server.js"
       ]
     }
   }

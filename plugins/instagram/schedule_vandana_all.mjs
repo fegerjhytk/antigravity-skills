@@ -4,7 +4,7 @@ import { scheduleReelDirect, sleep } from "./schedule_runner.mjs";
 const SLOTS = [
   {
     slot: 1,
-    file: "/Users/deep/Desktop/Brut_Iron_Product_Video_NoBranding.mp4",
+    file: "/Users/admin/Desktop/Brut_Iron_Product_Video_NoBranding.mp4",
     day: "12",
     hour: "11",
     minute: "00",
@@ -14,7 +14,7 @@ const SLOTS = [
   },
   {
     slot: 2,
-    file: "/Users/deep/Desktop/Alpha_Iron_NoBranding.mp4",
+    file: "/Users/admin/Desktop/Alpha_Iron_NoBranding.mp4",
     day: "13",
     hour: "11",
     minute: "00",
@@ -24,7 +24,7 @@ const SLOTS = [
   },
   {
     slot: 3,
-    file: "/Users/deep/Desktop/Immersion_Heater_Promo_9-16_NoBranding.mp4",
+    file: "/Users/admin/Desktop/Immersion_Heater_Promo_9-16_NoBranding.mp4",
     day: "14",
     hour: "11",
     minute: "00",
@@ -34,7 +34,7 @@ const SLOTS = [
   },
   {
     slot: 4,
-    file: "/Users/deep/Desktop/Z-06_Room_Heater_Promo_16-9_NoBranding.mp4",
+    file: "/Users/admin/Desktop/Z-06_Room_Heater_Promo_16-9_NoBranding.mp4",
     day: "15",
     hour: "11",
     minute: "00",
@@ -44,7 +44,7 @@ const SLOTS = [
   },
   {
     slot: 5,
-    file: "/Users/deep/Desktop/Heater_Promo_9-16_NoBranding.mp4",
+    file: "/Users/admin/Desktop/Heater_Promo_9-16_NoBranding.mp4",
     day: "16",
     hour: "11",
     minute: "00",
@@ -54,7 +54,7 @@ const SLOTS = [
   },
   {
     slot: 6,
-    file: "/Users/deep/Desktop/Quartz_Heater_Promo_9-16_NoBranding.mp4",
+    file: "/Users/admin/Desktop/Quartz_Heater_Promo_9-16_NoBranding.mp4",
     day: "17",
     hour: "11",
     minute: "00",
@@ -64,7 +64,7 @@ const SLOTS = [
   },
   {
     slot: 7,
-    file: "/Users/deep/Desktop/0612_Reel_Fan_NoBranding.mp4",
+    file: "/Users/admin/Desktop/0612_Reel_Fan_NoBranding.mp4",
     day: "18",
     hour: "11",
     minute: "00",
@@ -74,7 +74,7 @@ const SLOTS = [
   },
   {
     slot: 8,
-    file: "/Users/deep/Desktop/Spencer_Gold_Fan_Promo_NoBranding.mp4",
+    file: "/Users/admin/Desktop/Spencer_Gold_Fan_Promo_NoBranding.mp4",
     day: "19",
     hour: "11",
     minute: "00",
@@ -84,7 +84,7 @@ const SLOTS = [
   },
   {
     slot: 9,
-    file: "/Users/deep/Desktop/White_Spencer_Fan_Commercial_NoBranding.mp4",
+    file: "/Users/admin/Desktop/White_Spencer_Fan_Commercial_NoBranding.mp4",
     day: "20",
     hour: "11",
     minute: "00",

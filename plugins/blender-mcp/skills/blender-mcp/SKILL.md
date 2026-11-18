@@ -15,12 +15,12 @@ Connects Google Antigravity directly to **Blender 5.2.2 LTS** (`/Applications/Bl
 ## Quick Start: Enabling Live Control in Blender
 
 The add-on is already installed in Blender 5.2's add-ons folder and saved in `~/Downloads`:
-- **Blender Add-ons Path:** `/Users/deep/Library/Application Support/Blender/5.2/scripts/addons/blender_mcp_addon.py`
-- **Downloads Copy:** `/Users/deep/Downloads/blender_mcp_addon.py`
+- **Blender Add-ons Path:** `/Users/admin/Library/Application Support/Blender/5.2/scripts/addons/blender_mcp_addon.py`
+- **Downloads Copy:** `/Users/admin/Downloads/blender_mcp_addon.py`
 
 To turn on the live listener inside Blender:
 1. Open `/Applications/Blender.app`.
-2. Go to **Edit > Preferences > Add-ons**, search for **Blender MCP (Antigravity Bridge)**, and enable the checkbox (or click **Install from Disk...** and select `/Users/deep/Downloads/blender_mcp_addon.py`).
+2. Go to **Edit > Preferences > Add-ons**, search for **Blender MCP (Antigravity Bridge)**, and enable the checkbox (or click **Install from Disk...** and select `/Users/admin/Downloads/blender_mcp_addon.py`).
 3. In the 3D Viewport, press **`N`** to open the right-hand Sidebar, click the **`BlenderMCP`** tab, and click **Start MCP Server** (listens on `127.0.0.1:9876`).
 
 ---
@@ -37,7 +37,7 @@ To turn on the live listener inside Blender:
 | `blender_delete_object` | Remove an object from the scene |
 | `blender_set_material` | Create/update a Blender 4.x/5.x Principled BSDF material (`Base Color`, `Metallic`, `Roughness`, `IOR`, `Transmission Weight`, `Emission Color`) |
 | `blender_execute_code` | Run arbitrary `bpy` / `bmesh` / `mathutils` Python code on Blender's main thread |
-| `blender_capture_viewport` | Save a viewport/camera render to `/Users/deep/Downloads` and return the `file://` path for visual inspection |
+| `blender_capture_viewport` | Save a viewport/camera render to `/Users/admin/Downloads` and return the `file://` path for visual inspection |
 | `blender_polyhaven_search` | Search free Poly Haven HDRIs, PBR textures, and models |
 | `blender_polyhaven_download` | Download a Poly Haven HDRI or PBR texture and wire it directly into the scene |
 | `blender_run_headless` | Run any `bpy` Python script in `/Applications/Blender.app/Contents/MacOS/Blender --background` |
@@ -52,4 +52,4 @@ To turn on the live listener inside Blender:
   - `"Transmission Weight"` (replaces old `"Transmission"`)
   - `"Coat Weight"` (replaces old `"Clearcoat"`)
 - **Render Engines:** Use `'BLENDER_EEVEE'` for fast EEVEE renders or `'CYCLES'` for raytraced renders.
-- **Saves & Exports:** Save rendered previews and `.blend` outputs to `/Users/deep/Downloads` and provide clickable `file:///Users/deep/Downloads/...` links.
+- **Saves & Exports:** Save rendered previews and `.blend` outputs to `/Users/admin/Downloads` and provide clickable `file:///Users/admin/Downloads/...` links.

@@ -12,7 +12,7 @@ Use this skill when generating assets with Magnific AI or placing icons, graphic
 Whenever the user asks to place an icon, object, element, or image into Illustrator (e.g., *"place phone icon to illustrator /magnific"*, *"add instagram icon"*, *"try another"*, *"make it outline"*), run:
 
 ```bash
-node /Users/deep/.gemini/config/plugins/magnific/smart_illustrator_placer.js "<user_request>"
+node /Users/admin/.gemini/config/plugins/magnific/smart_illustrator_placer.js "<user_request>"
 ```
 
 ### How It Automatically Adapts to the User:
@@ -40,7 +40,7 @@ node /Users/deep/.gemini/config/plugins/magnific/smart_illustrator_placer.js "<u
 1. **`magnific_generate_image`**: Generates high-resolution images using Mystic AI (`1k` fast default, `2k`, `4k`).
 2. **`magnific_upscale_image`**: Upscales and enhances images (`2x`, `4x`, `8x`, `16x`).
 3. **`magnific_remove_background`**: Removes background for clean transparent cutouts.
-4. **`magnific_download_asset`**: Downloads assets to `/Users/deep/Downloads`.
+4. **`magnific_download_asset`**: Downloads assets to `/Users/admin/Downloads`.
 
 ## Headless API & Prohibited Chrome Automation (MANDATORY)
 
@@ -56,4 +56,4 @@ node /Users/deep/.gemini/config/plugins/magnific/smart_illustrator_placer.js "<u
     - `limit=<count>`
 
 ## Mandatory Rule
-- All generated or downloaded assets are saved to `/Users/deep/Downloads`. Always provide the clickable local path (`file:///Users/deep/Downloads/...`).
+- All generated or downloaded assets are saved to `/Users/admin/Downloads`. Always provide the clickable local path (`file:///Users/admin/Downloads/...`).

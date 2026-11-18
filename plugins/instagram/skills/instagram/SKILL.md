@@ -9,7 +9,7 @@ Use the `instagram` MCP server tools to authenticate and manage multiple Instagr
 
 ## 1. Multi-Account Management, Saved Sessions & Inline Credentials
 
-All sessions and account metadata are persisted with `0600` permissions inside `/Users/deep/.gemini/config/plugins/instagram/auth_info/`:
+All sessions and account metadata are persisted with `0600` permissions inside `/Users/admin/.gemini/config/plugins/instagram/auth_info/`:
 - `auth_info/accounts.json` — Registry of all saved accounts and `defaultAccount`
 - `auth_info/sessions/<username>.json` — Per-account serialized cookies and device fingerprint
 

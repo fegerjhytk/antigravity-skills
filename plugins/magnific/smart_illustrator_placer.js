@@ -20,7 +20,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const STATE_PATH = path.join(__dirname, "last_placed_state.json");
-const DOWNLOADS_DIR = "/Users/deep/Downloads";
+const DOWNLOADS_DIR = "/Users/admin/Downloads";
 const ILLUSTRATOR_APP = "/Applications/Adobe Illustrator 2026/Adobe Illustrator.app";
 
 const MAGNIFIC_API_KEY = process.env.MAGNIFIC_API_KEY || "MSe71acb729bb54998838a1132965a23d2";

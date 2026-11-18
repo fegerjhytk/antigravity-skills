@@ -4,11 +4,8 @@
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/android-cli-plugin",
         "marketplace": "antigravity-plugins-official",
-        "version": "1.0.16500706"
+        "version": "1.0.16625370"
       }
-    },
-    "blender-mcp": {
-      "enabled": true
     },
     "chrome-devtools-plugin": {
       "installedFrom": {
@@ -18,13 +15,32 @@
       }
     },
     "coderabbit": {
-      "enabled": true
-    },
-    "data-agent-kit-plugin": {
       "installedFrom": {
-        "id": "antigravity-plugins-official/plugin/data-agent-kit-plugin",
-        "marketplace": "antigravity-plugins-official",
-        "version": "1.1.0"
+        "id": "antigravity-plugins-partners/plugin/coderabbit",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "1.2.1"
+      }
+    },
+    "context7": {
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/context7",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "1.0.1"
+      }
+    },
+    "dynatrace": {
+      "enabled": false,
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/dynatrace",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "10.0.0"
+      }
+    },
+    "figma": {
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/figma",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "2.2.208-agy.82ddeba0"
       }
     },
     "firebase": {
@@ -34,43 +50,33 @@
         "version": "1.0.3"
       }
     },
-    "flutter": {
-      "installedFrom": {
-        "id": "antigravity-plugins-official/plugin/flutter",
-        "marketplace": "antigravity-plugins-official",
-        "version": "1.0.6"
-      }
-    },
     "gcalendar": {
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/gcalendar",
         "marketplace": "antigravity-plugins-official",
-        "version": "0.0.6"
+        "version": "0.0.8"
       }
     },
     "gdocs": {
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/gdocs",
         "marketplace": "antigravity-plugins-official",
-        "version": "0.0.7"
+        "version": "0.0.9"
       }
     },
     "gdrive": {
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/gdrive",
         "marketplace": "antigravity-plugins-official",
-        "version": "0.0.7"
+        "version": "0.0.11"
       }
     },
     "gemini-api": {
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/gemini-api",
         "marketplace": "antigravity-plugins-official",
-        "version": "2.3.0"
+        "version": "2.7.0"
       }
-    },
-    "get-shit-done": {
-      "enabled": true
     },
     "google-antigravity-sdk": {
       "installedFrom": {
@@ -79,80 +85,94 @@
         "version": "0.0.9"
       }
     },
-    "google-developer-knowledge": {
-      "installedFrom": {
-        "id": "antigravity-plugins-official/plugin/google-developer-knowledge",
-        "marketplace": "antigravity-plugins-official",
-        "version": "1.0.1"
-      }
-    },
-    "google_maps_platform": {
-      "installedFrom": {
-        "id": "antigravity-plugins-official/plugin/google_maps_platform",
-        "marketplace": "antigravity-plugins-official",
-        "version": "1.0.0"
-      }
-    },
     "gsheets": {
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/gsheets",
         "marketplace": "antigravity-plugins-official",
-        "version": "0.0.6"
+        "version": "0.0.8"
       }
     },
     "gslides": {
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/gslides",
         "marketplace": "antigravity-plugins-official",
-        "version": "0.0.6"
+        "version": "0.0.8"
       }
     },
-    "magnific": {
-      "enabled": true
-    },
-    "modern-web-guidance-plugin": {
+    "linear": {
       "installedFrom": {
-        "id": "antigravity-plugins-official/plugin/modern-web-guidance-plugin",
-        "marketplace": "antigravity-plugins-official",
-        "version": "0.0.195"
+        "id": "antigravity-plugins-partners/plugin/linear",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "1.0.0-agy.4dbbe23f"
       }
     },
-    "ralph-loop": {
-      "enabled": true
+    "looker": {
+      "enabled": true,
+      "installedFrom": {
+        "id": "antigravity-plugins-official/plugin/looker",
+        "marketplace": "antigravity-plugins-official",
+        "version": "1.0.0"
+      },
+      "mcp": {
+        "looker_looker": {
+          "variables": {
+            "LookerFQDN": "gen-lang-client-0144288289"
+          }
+        }
+      }
     },
-    "roo-code": {
-      "enabled": true
+    "mobbin": {
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/mobbin",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "1.5.0"
+      }
     },
     "science": {
       "installedFrom": {
         "id": "antigravity-plugins-official/plugin/science",
         "marketplace": "antigravity-plugins-official",
-        "version": "1.3.0"
+        "version": "1.4.0"
+      }
+    },
+    "stripe": {
+      "installedFrom": {
+        "id": "antigravity-plugins-partners/plugin/stripe",
+        "marketplace": "antigravity-plugins-partners",
+        "version": "0.0.2"
       }
     }
   },
   "sidecars": {
+    "android-cli-plugin/compose-preview": {
+      "projectId": "17af10d3-bba7-46fd-964b-5fd931219a27",
+      "schemaVersion": 1
+    },
+    "android-cli-plugin/device-hub": {
+      "projectId": "2d6b65b0-cd67-4680-81b9-8574b0ad7d98",
+      "schemaVersion": 1
+    },
     "science/biomolecular_structure_viewer": {
-      "projectId": "b18ea3e2-0086-4373-9849-574e3a26ea71",
-      "resolvedPermissions": null,
+      "projectId": "3d2672ff-d1d9-431e-82aa-b7091af2aa93",
+      "schemaVersion": 1
+    },
+    "swarm/swarm_board": {
+      "projectId": "113a97df-c3be-437d-8cbe-03118ba27c27",
+      "resolvedPermissions": {},
       "schemaVersion": 1
     }
   },
   "userSettings": {
     "autoExecutionPolicy": "CASCADE_COMMANDS_AUTO_EXECUTION_EAGER",
-    "browserJsExecutionPolicy": "BROWSER_JS_EXECUTION_POLICY_TURBO",
-    "conversationWidth": "CONVERSATION_WIDTH_NARROW",
     "enableTerminalSandbox": false,
-    "globalPermissionGrants": {
-      "allow": [
-        "execute_url(https://www.magnific.com/app)"
-      ]
-    },
     "nonWorkspaceFileAccessPolicy": "AGENT_SETTING_POLICY_ALLOW",
     "permissionGrantsV2Migrated": true,
+    "permissionPreset": "AGENT_PERMISSION_PRESET_TURBO",
     "remoteControlEnabled": true,
-    "remoteControlHostname": "deeps-macbook-pro-local-roving-corona",
+    "remoteControlHostname": "macbookpro-lan-swift-vector",
     "sandboxEnabledAtV2Migration": true,
-    "themeMode": "THEME_MODE_INHERIT"
+    "voiceName": "Arlo",
+    "voiceSpeed": 1,
+    "voiceVolume": 87
   }
 }
