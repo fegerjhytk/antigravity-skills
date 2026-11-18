@@ -11,7 +11,7 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 
 ```
 .
-├── skills/              # Custom agent skills and workflows (66 skills)
+├── skills/              # Custom agent skills and workflows (67 skills)
 ├── third-party-skills/  # Third-party agent skills & testing suites (63 skills)
 ├── rules/               # Custom behavioral rules (WhatsApp, Magnific, Codex, Brand Engine, etc.)
 ├── mcp_config.json      # MCP server configurations (Blender, Canva, Instagram, Flow, Vercel, Brand Engine, etc.)
@@ -23,7 +23,7 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 
 ---
 
-## 1. Custom Skills (`skills/` — 66 Skills)
+## 1. Custom Skills (`skills/` — 67 Skills)
 
 ### 🎬 Kinetic Video, Motion & Animation
 - **`ae-comp-to-gif`**: Converts Adobe After Effects compositions to butter-smooth, non-lagging GIFs with automatic framerate harmonic selection (50/25/20 FPS), subcomp duration synchronization, seamless loop protection, two-pass differential palette optimization, and dual master/web deliverable generation.
@@ -64,6 +64,7 @@ GitHub: [@fegerjhytk](https://github.com/fegerjhytk)
 - **`illustrator-to-powerpoint`**: Extracts Illustrator artwork and rebuilds it as native, fully editable Microsoft PowerPoint (.pptx) objects (shapes, text boxes, crops, formatting).
 - **`improver`**: Layout and graphic refinement workflows for Illustrator artwork.
 - **`powerpoint-image-sync`**: Automatically places images from any specified folder onto sequenced blank PowerPoint slides using Picture Fill.
+- **`pub-perk-resizes`**: Audit or produce the static Pub Perks campaign placements from an approved Illustrator master using the established 23-size set, folder structure, naming, QR rules, and print and JPEG exports.
 - **`realistic-image-prompts`**: Generation-ready prompts for photographic, natural-looking human portraits with authentic lens optics (35mm/85mm) and natural skin subsurface scattering.
 - **`recreate-image-in-illustrator`**: Precise image-to-vector reconstruction with live editable text frames and unchanged copy.
 - **`story-bible-builder`**: World-building, lore management, and cinematic story bible generation.
