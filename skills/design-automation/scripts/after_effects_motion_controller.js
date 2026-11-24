@@ -202,9 +202,15 @@ function renderAEPComposition(aepPath, compName, outputPath) {
   }
 
   console.log(`[After Effects] Rendering composition "${compName}" to: ${outputPath}`);
-  const cmd = `"${AERENDER_PATH}" -project "${aepPath}" -comp "${compName}" -output "${outputPath}"`;
-  const res = execSync(cmd, { encoding: 'utf8' });
-  return { success: true, outputPath, stdout: res };
+  const res = spawnSync(AERENDER_PATH, ['-project', aepPath, '-comp', compName, '-output', outputPath], {
+    encoding: 'utf8',
+    maxBuffer: 50 * 1024 * 1024
+  });
+
+  if (res.status !== 0) {
+    throw new Error(`aerender failed with code ${res.status}: ${res.stderr || res.stdout}`);
+  }
+  return { success: true, outputPath, stdout: res.stdout };
 }
 
 /**
@@ -222,14 +228,27 @@ function buildAIVideoShowcaseComp(options = {}) {
   const audioDir = path.join(projectDir, '(Footage)', 'Audio');
   fs.mkdirSync(audioDir, { recursive: true });
 
-  const sfxLibraryDir = path.join(
-    process.env.HOME,
-    'Library/CloudStorage/GoogleDrive-deepaanshukumar@gmail.com/Shared drives/Zept/After effect effect_assect/05_Audio & SFX'
-  );
+  // Resolve SFX library path dynamically from env or active Google Drive storage
+  let sfxLibraryDir = process.env.SFX_LIBRARY_DIR || '';
+  if (!sfxLibraryDir) {
+    const cloudStorageDir = path.join(process.env.HOME, 'Library/CloudStorage');
+    if (fs.existsSync(cloudStorageDir)) {
+      try {
+        const driveFolders = fs.readdirSync(cloudStorageDir).filter(f => f.startsWith('GoogleDrive-'));
+        for (const df of driveFolders) {
+          const candidate = path.join(cloudStorageDir, df, 'Shared drives/Zept/After effect effect_assect/05_Audio & SFX');
+          if (fs.existsSync(candidate)) {
+            sfxLibraryDir = candidate;
+            break;
+          }
+        }
+      } catch (_) {}
+    }
+  }
 
-  const whooshB = path.join(sfxLibraryDir, 'SFX/Sound Effects/Whooshes/14 Fast Whoosh B.wav');
-  const whooshSimple = path.join(sfxLibraryDir, 'SFX/Sound Effects/Whooshes/17 Simple_Whoosh.wav');
-  const flash = path.join(sfxLibraryDir, 'SFX/Sound Effects V4/camera shot flash 2.mp3');
+  const whooshB = sfxLibraryDir ? path.join(sfxLibraryDir, 'SFX/Sound Effects/Whooshes/14 Fast Whoosh B.wav') : '';
+  const whooshSimple = sfxLibraryDir ? path.join(sfxLibraryDir, 'SFX/Sound Effects/Whooshes/17 Simple_Whoosh.wav') : '';
+  const flash = sfxLibraryDir ? path.join(sfxLibraryDir, 'SFX/Sound Effects V4/camera shot flash 2.mp3') : '';
 
   if (fs.existsSync(whooshB) && !fs.existsSync(path.join(audioDir, '14 Fast Whoosh B.wav'))) {
     fs.copyFileSync(whooshB, path.join(audioDir, '14 Fast Whoosh B.wav'));
@@ -272,12 +291,12 @@ function preflightArtworkForAnimation(aiPath) {
   if (!fs.existsSync(runnerPath)) {
     return { success: false, error: "design-qc-visual-diff skill not found" };
   }
-  try {
-    const res = execSync(`python3 "${runnerPath}" --active`, { encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] });
-    return { success: true, output: res };
-  } catch (err) {
-    return { success: false, error: err.message, output: err.stdout };
+  const args = aiPath ? ['--file', aiPath] : ['--active'];
+  const res = spawnSync('python3', [runnerPath, ...args], { encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 });
+  if (res.status !== 0) {
+    return { success: false, error: res.stderr || 'QC audit failed', output: res.stdout };
   }
+  return { success: true, output: res.stdout };
 }
 
 /**
@@ -292,13 +311,12 @@ function generateAnimationVisualDiff(beforePath, afterPath, outputDir, mode = 'a
     return { success: false, error: "visual_diff_engine.py not found in design-qc-visual-diff" };
   }
   const out = outputDir || path.join(process.env.HOME, 'Downloads', 'AE_Visual_Diff');
-  try {
-    const cmd = `uv run --with pillow python3 "${enginePath}" --before "${beforePath}" --after "${afterPath}" --mode ${mode} --output "${out}"`;
-    const res = execSync(cmd, { encoding: 'utf8', stdio: ['pipe', 'pipe', 'pipe'] });
-    return { success: true, outputDir: out, log: res };
-  } catch (err) {
-    return { success: false, error: err.message, output: err.stdout };
+  const args = ['run', '--with', 'pillow', 'python3', enginePath, '--before', beforePath, '--after', afterPath, '--mode', mode, '--output', out];
+  const res = spawnSync('uv', args, { encoding: 'utf8', maxBuffer: 10 * 1024 * 1024 });
+  if (res.status !== 0) {
+    return { success: false, error: res.stderr || 'Visual diff generation failed', output: res.stdout };
   }
+  return { success: true, outputDir: out, log: res.stdout };
 }
 
 /**

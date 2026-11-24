@@ -18,6 +18,7 @@ flowchart TD
     A --> PS["scripts/photoshop_mars_controller.js (Mars Premedia Engine)"]
     A --> AE["scripts/after_effects_motion_controller.js"]
     A --> QC["design-qc-visual-diff (Automated QC & Visual Proofing Engine)"]
+    A --> CR["scripts/chrome_active_tab_controller.js (Chrome Active Tab Engine)"]
     
     subgraph FlowGen["Google Flow Media Generation"]
         GF --> GF1["Nano Banana 2.1 (Hero Images x4 -> Links/)"]
@@ -239,6 +240,16 @@ Prepares standard project directory architecture on Desktop:
 
 ---
 
+### Stage 12: Chrome Active Tab Automation (`chrome-active-tab-automation`)
+> [!NOTE]
+> Directly interacts with open, authenticated Google Chrome sessions on macOS (Google Flow, Instagram, Canva, web dashboards) via AppleScript, injected JavaScript, and native OS events without third-party browser drivers:
+> - **Zero-Driver Session Reuse**: Connects directly to existing user sessions and cookies; bypasses bot gates and anti-scraping blocks.
+> - **Rich-Text & React Input Injection (`isTrusted: false` Bypass)**: Automates rich-text editors (Meta Lexical, Draft.js, Notion, Slack) using system clipboard (`pbcopy`) and native AppleScript `Cmd+V` keystrokes.
+> - **In-Memory File Uploads**: Chunks local asset binaries into 400KB base64 blocks directly into tab memory, constructing synthetic DOM `DataTransfer` file lists to dispatch native `change` events on `<input type="file">`.
+> - **Low-Level Hardware Clicks**: Uses macOS CoreGraphics / Swift HID events for Canvas/SVG elements that ignore standard DOM `.click()` events.
+
+---
+
 ## CLI Usage
 
 ### Run Full Pipeline
@@ -310,6 +321,21 @@ node /Users/admin/.gemini/config/skills/design-automation/scripts/pipeline_runne
 
 # Generate Visual Difference Comparison (Image Mode & Marked Mode with Pins)
 node /Users/admin/.gemini/config/skills/design-automation/scripts/pipeline_runner.js --action diff --before "/path/to/before.ai" --after "/path/to/after.ai" --diff-mode all
+
+# Check Google Chrome automation and active tab matching
+node /Users/admin/.gemini/config/skills/design-automation/scripts/pipeline_runner.js --action chrome-status --domain "flow.google"
+
+# Execute JavaScript inside active Chrome tab matching target domain
+node /Users/admin/.gemini/config/skills/design-automation/scripts/pipeline_runner.js --action chrome-eval --domain "flow.google" --code "document.title"
+
+# Paste text via macOS system clipboard into rich-text/React inputs
+node /Users/admin/.gemini/config/skills/design-automation/scripts/pipeline_runner.js --action chrome-paste --domain "instagram.com" --selector "div[contenteditable=true]" --text "New visual campaign drop #luxury"
+
+# Upload local asset into Chrome file input via in-memory base64 DataTransfer
+node /Users/admin/.gemini/config/skills/design-automation/scripts/pipeline_runner.js --action chrome-upload --domain "canva.com" --file "/path/to/asset.png" --selector "input[type=file]"
+
+# Inject low-level CoreGraphics / Swift hardware click
+node /Users/admin/.gemini/config/skills/design-automation/scripts/pipeline_runner.js --action chrome-click --x 450 --y 320
 ```
 
 ---

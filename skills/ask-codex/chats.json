@@ -578,6 +578,293 @@
       "turnCount": 1,
       "historyFiles": [],
       "associatedFiles": []
+    },
+    "write-a-product-image-prompt": {
+      "product": "write-a-product-image-prompt",
+      "sessionId": "01a1b6c1-f984-7130-9d4e-a8d8f39af0d5",
+      "chatTitle": "Write a product image prompt",
+      "summary": "Discovered Codex session: \"Write a product image prompt\"",
+      "keywords": [
+        "write",
+        "product",
+        "image",
+        "prompt"
+      ],
+      "firstAsked": "2026-11-07T16:05:32.511242Z",
+      "lastAsked": "2026-11-07T16:05:32.511242Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "generate-transparent-product-image": {
+      "product": "generate-transparent-product-image",
+      "sessionId": "01a1b6d4-bd59-74d3-bbce-ab65f8037a6d",
+      "chatTitle": "Generate transparent product image",
+      "summary": "Discovered Codex session: \"Generate transparent product image\"",
+      "keywords": [
+        "generate",
+        "transparent",
+        "product",
+        "image"
+      ],
+      "firstAsked": "2026-11-07T16:26:10.455249Z",
+      "lastAsked": "2026-11-07T16:26:10.455249Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "extract-logo-with-transparency": {
+      "product": "extract-logo-with-transparency",
+      "sessionId": "01a1b6d6-2403-7ee0-968e-4d1dbfdda655",
+      "chatTitle": "Extract logo with transparency",
+      "summary": "Discovered Codex session: \"Extract logo with transparency\"",
+      "keywords": [
+        "extract",
+        "logo",
+        "with",
+        "transparency"
+      ],
+      "firstAsked": "2026-11-07T16:27:46.952821Z",
+      "lastAsked": "2026-11-07T16:27:46.952821Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "design-pdf-in-indesign": {
+      "product": "design-pdf-in-indesign",
+      "sessionId": "01a1e889-9d3a-7193-9585-6a1612072901",
+      "chatTitle": "Design PDF in InDesign",
+      "summary": "Discovered Codex session: \"Design PDF in InDesign\"",
+      "keywords": [
+        "design",
+        "pdf",
+        "indesign"
+      ],
+      "firstAsked": "2026-11-17T08:05:01.732769Z",
+      "lastAsked": "2026-11-17T08:05:01.732769Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "update-design-colors-and-link": {
+      "product": "update-design-colors-and-link",
+      "sessionId": "01a1ea98-99e8-7252-9dca-eed25db91453",
+      "chatTitle": "Update design colors and link",
+      "summary": "Discovered Codex session: \"Update design colors and link\"",
+      "keywords": [
+        "update",
+        "design",
+        "colors",
+        "and",
+        "link"
+      ],
+      "firstAsked": "2026-11-17T17:40:39.771749Z",
+      "lastAsked": "2026-11-17T17:40:39.771749Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "understand-bluebiz-file-first": {
+      "product": "understand-bluebiz-file-first",
+      "sessionId": "01a1ed1a-d912-7612-be7a-06f1df93d475",
+      "chatTitle": "Understand Bluebiz file first",
+      "summary": "Discovered Codex session: \"Understand Bluebiz file first\"",
+      "keywords": [
+        "understand",
+        "bluebiz",
+        "file",
+        "first"
+      ],
+      "firstAsked": "2026-11-18T05:22:05.91873Z",
+      "lastAsked": "2026-11-18T05:22:05.91873Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "bluebiz-text-and-image-change": {
+      "product": "bluebiz-text-and-image-change",
+      "sessionId": "01a1ed1a-d912-7612-be7a-06f1df93d475",
+      "chatTitle": "Bluebiz text and image change",
+      "summary": "Discovered Codex session: \"Bluebiz text and image change\"",
+      "keywords": [
+        "bluebiz",
+        "text",
+        "and",
+        "image",
+        "change"
+      ],
+      "firstAsked": "2026-11-18T06:00:06.039404Z",
+      "lastAsked": "2026-11-18T06:00:06.039404Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "wait-for-edit-signal": {
+      "product": "wait-for-edit-signal",
+      "sessionId": "01a1ed4e-f1a6-7f82-940e-f20751debb7f",
+      "chatTitle": "Wait for edit signal",
+      "summary": "Discovered Codex session: \"Wait for edit signal\"",
+      "keywords": [
+        "wait",
+        "for",
+        "edit",
+        "signal"
+      ],
+      "firstAsked": "2026-11-18T06:19:01.747681Z",
+      "lastAsked": "2026-11-18T06:19:01.747681Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "understand-the-main-image": {
+      "product": "understand-the-main-image",
+      "sessionId": "01a1ee0b-51da-7910-8f28-8e221e877ead",
+      "chatTitle": "Understand the main image",
+      "summary": "Discovered Codex session: \"Understand the main image\"",
+      "keywords": [
+        "understand",
+        "the",
+        "main",
+        "image"
+      ],
+      "firstAsked": "2026-11-18T09:44:46.419535Z",
+      "lastAsked": "2026-11-18T09:44:46.419535Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "document-pub-perks-resize-workflow": {
+      "product": "document-pub-perks-resize-workflow",
+      "sessionId": "01a1ee6b-b040-7cf0-a3d4-f99411ccdeac",
+      "chatTitle": "Document Pub Perks resize workflow",
+      "summary": "Discovered Codex session: \"Document Pub Perks resize workflow\"",
+      "keywords": [
+        "document",
+        "pub",
+        "perks",
+        "resize",
+        "workflow"
+      ],
+      "firstAsked": "2026-11-18T11:30:02.192477Z",
+      "lastAsked": "2026-11-18T11:30:02.192477Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "new-voice-chat": {
+      "product": "new-voice-chat",
+      "sessionId": "01a1efad-a383-7781-add8-f5faaf3418bb",
+      "chatTitle": "New voice chat",
+      "summary": "Discovered Codex session: \"New voice chat\"",
+      "keywords": [
+        "new",
+        "voice",
+        "chat"
+      ],
+      "firstAsked": "2026-11-18T17:21:42.015443Z",
+      "lastAsked": "2026-11-18T17:21:42.015443Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "antigravity-mcp-tools": {
+      "product": "antigravity-mcp-tools",
+      "sessionId": "01a1efad-a383-7781-add8-f5faaf3418bb",
+      "chatTitle": "Antigravity MCP Tools",
+      "summary": "Discovered Codex session: \"Antigravity MCP Tools\"",
+      "keywords": [
+        "antigravity",
+        "mcp",
+        "tools"
+      ],
+      "firstAsked": "2026-11-18T17:24:03.528879Z",
+      "lastAsked": "2026-11-18T17:24:03.528879Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "guardian-review": {
+      "product": "guardian-review",
+      "sessionId": "01a1efd4-6055-7db0-8ea1-630416a42a95",
+      "chatTitle": "Guardian review",
+      "summary": "Discovered Codex session: \"Guardian review\"",
+      "keywords": [
+        "guardian",
+        "review"
+      ],
+      "firstAsked": "2026-11-18T18:03:55.451445Z",
+      "lastAsked": "2026-11-18T18:03:55.451445Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "remove-login-screen-and-header": {
+      "product": "remove-login-screen-and-header",
+      "sessionId": "01a1f33c-1dd4-7551-80d8-93edc3bc77a9",
+      "chatTitle": "Remove login screen and header",
+      "summary": "Discovered Codex session: \"Remove login screen and header\"",
+      "keywords": [
+        "remove",
+        "login",
+        "screen",
+        "and",
+        "header"
+      ],
+      "firstAsked": "2026-11-19T09:56:09.641103Z",
+      "lastAsked": "2026-11-19T09:56:09.641103Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "clarify-task-request": {
+      "product": "clarify-task-request",
+      "sessionId": "01a1f756-bd24-7030-9884-71725f81bf5a",
+      "chatTitle": "Clarify task request",
+      "summary": "Discovered Codex session: \"Clarify task request\"",
+      "keywords": [
+        "clarify",
+        "task",
+        "request"
+      ],
+      "firstAsked": "2026-11-20T05:03:43.517251Z",
+      "lastAsked": "2026-11-20T05:03:43.517251Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "add-retro-vibe-to-image": {
+      "product": "add-retro-vibe-to-image",
+      "sessionId": "01a1f7b0-4ab5-7ca2-9b1e-5efbfd6535e0",
+      "chatTitle": "Add retro vibe to image",
+      "summary": "Discovered Codex session: \"Add retro vibe to image\"",
+      "keywords": [
+        "add",
+        "retro",
+        "vibe",
+        "image"
+      ],
+      "firstAsked": "2026-11-20T06:41:33.748377Z",
+      "lastAsked": "2026-11-20T06:41:33.748377Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
+    },
+    "combine-five-indesign-scripts": {
+      "product": "combine-five-indesign-scripts",
+      "sessionId": "01a1fa1f-8636-7be1-8665-473309caade0",
+      "chatTitle": "Combine five InDesign scripts",
+      "summary": "Discovered Codex session: \"Combine five InDesign scripts\"",
+      "keywords": [
+        "combine",
+        "five",
+        "indesign",
+        "scripts"
+      ],
+      "firstAsked": "2026-11-20T18:02:18.327006Z",
+      "lastAsked": "2026-11-20T18:02:18.327006Z",
+      "turnCount": 1,
+      "historyFiles": [],
+      "associatedFiles": []
     }
   }
 }
